@@ -1,0 +1,4 @@
+//这是关闭 “头文件冗余 / 缺失” 检查的配置，为了减少 IDE 假警告，不影响编译和运行
+Diagnostics:
+  UnusedIncludes: None
+  MissingIncludes: None

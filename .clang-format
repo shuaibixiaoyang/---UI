@@ -1,0 +1,3 @@
+BasedOnStyle: Google   // 用 Google 风格做底子
+ColumnLimit: 120        // 一行最多 120 字符
+IndentWidth: 4          // 缩进 4 个空格

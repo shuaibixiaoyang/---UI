@@ -1,0 +1,1827 @@
+1	qgc_source_zh_CN.ts	Airframe is currently not set.
+2	qgc_source_zh_CN.ts	Frame Type
+3	qgc_source_zh_CN.ts	Channel 16
+4	qgc_source_zh_CN.ts	Show all settings (advanced)
+5	qgc_source_zh_CN.ts	Camera mount tilt speed:
+6	qgc_json_zh_CN.ts	Gimbal
+7	qgc_source_zh_CN.ts	Vehicle does not support guided rotate
+8	qgc_source_zh_CN.ts	Vehicle does not support guided takeoff
+9	qgc_source_zh_CN.ts	Unable to start takeoff: Vehicle failed to change to Takeoff mode.
+10	qgc_source_zh_CN.ts	Unable to start takeoff: Vehicle failed to arm.
+11	qgc_source_zh_CN.ts	Unable to start mission: Vehicle failed to change to Auto mode.
+12	qgc_source_zh_CN.ts	Return At
+13	qgc_source_zh_CN.ts	Current alttiude
+14	qgc_source_zh_CN.ts	Specified altitude
+15	qgc_source_zh_CN.ts	Flight Mode Settings
+16	qgc_source_zh_CN.ts	Follow Enabled
+17	qgc_source_zh_CN.ts	Follow System ID
+18	qgc_source_zh_CN.ts	Max Distance
+19	qgc_source_zh_CN.ts	Offset X
+20	qgc_source_zh_CN.ts	Offset Y
+21	qgc_source_zh_CN.ts	Offset Z
+22	qgc_source_zh_CN.ts	Offset Type
+23	qgc_source_zh_CN.ts	Altitude Type
+24	qgc_source_zh_CN.ts	Yaw Behavior
+25	qgc_source_zh_CN.ts	Servo Setup
+26	qgc_source_zh_CN.ts	Vehicle Action
+27	qgc_source_zh_CN.ts	Loss Timeout
+28	qgc_source_zh_CN.ts	Failsafe Options
+29	qgc_source_zh_CN.ts	Motors
+30	qgc_source_zh_CN.ts	Circle
+31	qgc_source_zh_CN.ts	Stabilize
+32	qgc_source_zh_CN.ts	Training
+33	qgc_source_zh_CN.ts	Acro
+34	qgc_source_zh_CN.ts	FBW A
+35	qgc_source_zh_CN.ts	FBW B
+36	qgc_source_zh_CN.ts	Cruise
+37	qgc_source_zh_CN.ts	Autotune
+38	qgc_source_zh_CN.ts	Auto
+39	qgc_source_zh_CN.ts	RTL
+40	qgc_source_zh_CN.ts	Loiter
+41	qgc_source_zh_CN.ts	Takeoff
+42	qgc_source_zh_CN.ts	Avoid ADSB
+43	qgc_source_zh_CN.ts	Guided
+44	qgc_source_zh_CN.ts	Initializing
+45	qgc_source_zh_CN.ts	QuadPlane Stabilize
+46	qgc_source_zh_CN.ts	QuadPlane Hover
+47	qgc_source_zh_CN.ts	QuadPlane Loiter
+48	qgc_source_zh_CN.ts	QuadPlane Land
+49	qgc_source_zh_CN.ts	QuadPlane RTL
+50	qgc_source_zh_CN.ts	QuadPlane AutoTune
+51	qgc_source_zh_CN.ts	QuadPlane Acro
+52	qgc_source_zh_CN.ts	Thermal
+53	qgc_source_zh_CN.ts	Loiter to QLand
+54	qgc_source_zh_CN.ts	Autoland
+55	qgc_source_zh_CN.ts	Requires vehicle reboot
+56	qgc_source_zh_CN.ts	Navigator w/ Blue Robotics Power Sense Module
+57	qgc_source_zh_CN.ts	Amps Offset:
+58	qgc_source_zh_CN.ts	Connect
+59	qgc_source_zh_CN.ts	Forwarding traffic: Mavlink traffic will keep being forwarded until application restarts
+60	qgc_source_zh_CN.ts	Remote Support
+61	qgc_source_zh_CN.ts	On this menu you can forward mavlink telemetry to an ardupilot support engineer.
+62	qgc_source_zh_CN.ts	Manual
+63	qgc_source_zh_CN.ts	Learning
+64	qgc_source_zh_CN.ts	Steering
+65	qgc_source_zh_CN.ts	Hold
+66	qgc_source_zh_CN.ts	Follow
+67	qgc_source_zh_CN.ts	Simple
+68	qgc_source_zh_CN.ts	Dock
+69	qgc_source_zh_CN.ts	Smart RTL
+70	qgc_source_zh_CN.ts	Maximum Altitude
+71	qgc_source_zh_CN.ts	Circle centered on Home
+72	qgc_source_zh_CN.ts	Inclusion/Exclusion Circles+Polygons
+73	qgc_source_zh_CN.ts	Breach action
+74	qgc_source_zh_CN.ts	Fence margin
+75	qgc_source_zh_CN.ts	Return to Launch
+76	qgc_source_zh_CN.ts	Battery:
+77	qgc_source_zh_CN.ts	Voltage:
+78	qgc_source_zh_CN.ts	Remaining Capacity:
+79	qgc_source_zh_CN.ts	EKF:
+80	qgc_source_zh_CN.ts	Internal Temperature:
+81	qgc_source_zh_CN.ts	external
+82	qgc_source_zh_CN.ts	Magnetic Declination
+83	qgc_source_zh_CN.ts	Manual Magnetic Declination
+84	qgc_source_zh_CN.ts	Fast compass calibration given vehicle position and yaw. This
+85	qgc_source_zh_CN.ts	results in zero diagonal and off-diagonal elements, so is only
+86	qgc_source_zh_CN.ts	suitable for vehicles where the field is close to spherical. It is
+87	qgc_source_zh_CN.ts	useful for large vehicles where moving the vehicle to calibrate it
+88	qgc_source_zh_CN.ts	is difficult. Point the vehicle North before using it.
+89	qgc_source_zh_CN.ts	Fast Calibration
+90	qgc_source_zh_CN.ts	Vehicle has no Valid positon, please provide it
+91	qgc_source_zh_CN.ts	Use GCS position instead
+92	qgc_source_zh_CN.ts	Use current map position instead
+93	qgc_source_zh_CN.ts	Lat:
+94	qgc_source_zh_CN.ts	Compass Motor Interference Calibration
+95	qgc_source_zh_CN.ts	This is recommended for vehicles that have only an internal compass and on vehicles where there is significant interference on the compass from the motors, power wires, etc.
+96	qgc_source_zh_CN.ts	Compass %1 calibration complete
+97	qgc_source_zh_CN.ts	Setup required
+98	qgc_source_zh_CN.ts	Barometer(s):
+99	qgc_source_zh_CN.ts	Not Supported(Over APM 4.1)
+100	qgc_source_zh_CN.ts	Ready
+101	qgc_source_zh_CN.ts	Frame selection
+102	qgc_source_zh_CN.ts	Would you like to load the default parameters for the frame?
+103	qgc_source_zh_CN.ts	Would you like to set the desired frame?
+104	qgc_source_zh_CN.ts	Yes, Load default parameter set for %1
+105	qgc_source_zh_CN.ts	No, set frame only
+106	qgc_source_zh_CN.ts	Confirm frame %1
+107	qgc_source_zh_CN.ts	Depth Hold
+108	qgc_source_zh_CN.ts	Surface
+109	qgc_source_zh_CN.ts	Position Hold
+110	qgc_source_zh_CN.ts	Motor Detection
+111	qgc_source_zh_CN.ts	Surftrak
+112	qgc_source_zh_CN.ts	Reverse Motor Direction
+113	qgc_source_zh_CN.ts	Server name:
+114	qgc_source_zh_CN.ts	Tuning
+115	qgc_source_zh_CN.ts	Roll axis rate controller P gain
+116	qgc_source_zh_CN.ts	Roll axis rate controller I gain
+117	qgc_source_zh_CN.ts	Roll axis rate controller D gain
+118	qgc_json_zh_CN.ts	Pitch
+119	qgc_source_zh_CN.ts	Pitch axis rate controller P gain
+120	qgc_source_zh_CN.ts	Pitch axis rate controller I gain
+121	qgc_source_zh_CN.ts	Pitch axis rate controller D gain
+122	qgc_json_zh_CN.ts	Yaw
+123	qgc_source_zh_CN.ts	Yaw axis rate controller P gain
+124	qgc_source_zh_CN.ts	Yaw axis rate controller I gain
+125	qgc_source_zh_CN.ts	Attitude Controller Parameters
+126	qgc_source_zh_CN.ts	3D mode: On
+127	qgc_source_zh_CN.ts	3D mode: Off
+128	qgc_source_zh_CN.ts	Set Spin Direction 1
+129	qgc_source_zh_CN.ts	Set Spin Direction 2
+130	qgc_source_zh_CN.ts	Actuator action command failed
+131	qgc_source_zh_CN.ts	Geometry
+132	qgc_source_zh_CN.ts	Actuator Testing
+133	qgc_source_zh_CN.ts	Configure some outputs in order to test them.
+134	qgc_source_zh_CN.ts	Careful: Actuator sliders are enabled
+135	qgc_source_zh_CN.ts	Propellers are removed - Enable sliders
+136	qgc_source_zh_CN.ts	Actuator Outputs
+137	qgc_source_zh_CN.ts	One or more actuator still needs to be assigned to an output.
+138	qgc_source_zh_CN.ts	Identify &amp; Assign Motors
+139	qgc_source_zh_CN.ts	Motor Order Identification and Assignment
+140	qgc_source_zh_CN.ts	Error
+141	qgc_source_zh_CN.ts	Spin Motor Again
+142	qgc_source_zh_CN.ts	Abort
+143	qgc_source_zh_CN.ts	Actuators
+144	qgc_source_zh_CN.ts	(Param not available)
+145	qgc_source_zh_CN.ts	All Motors
+146	qgc_source_zh_CN.ts	Actuator test command temporarily rejected
+147	qgc_source_zh_CN.ts	Actuator test command denied
+148	qgc_source_zh_CN.ts	Actuator test command not supported
+149	qgc_source_zh_CN.ts	Actuator test command failed
+150	qgc_source_zh_CN.ts	AirLink Link Settings
+151	qgc_source_zh_CN.ts	Login:
+152	qgc_source_zh_CN.ts	Password:
+153	qgc_source_zh_CN.ts	Don&apos;t have an account?
+154	qgc_source_zh_CN.ts	Register
+155	qgc_source_zh_CN.ts	List of available devices
+156	qgc_source_zh_CN.ts	Refresh
+157	qgc_source_zh_CN.ts	Click &quot;Refresh&quot; to authorize
+158	qgc_source_zh_CN.ts	Your vehicle is using a custom airframe configuration.
+159	qgc_source_zh_CN.ts	To change this configuration, select the desired airframe below then click &apos;Apply and Restart&apos;.
+160	qgc_source_zh_CN.ts	Relative To Launch
+161	qgc_source_zh_CN.ts	Specified altitudes are relative to launch position height.
+162	qgc_source_zh_CN.ts	AMSL
+163	qgc_source_zh_CN.ts	Specified altitudes are Above Mean Sea Level.
+164	qgc_source_zh_CN.ts	Calculated Above Terrain
+165	qgc_source_zh_CN.ts	Specified altitudes are distance above terrain. Actual altitudes sent to vehicle are calculated from terrain data and sent as AMSL values.
+166	qgc_source_zh_CN.ts	Terrain Frame
+167	qgc_source_zh_CN.ts	Specified altitudes are distance above terrain. The actual altitude flown is controlled by the vehicle either from terrain height maps being sent to vehicle or a distance sensor.
+168	qgc_source_zh_CN.ts	Mixed Modes
+169	qgc_source_zh_CN.ts	The altitude mode can differ for each individual item.
+170	qgc_source_zh_CN.ts	GStreamer Debug Level
+171	qgc_source_zh_CN.ts	Logging categories
+172	qgc_source_zh_CN.ts	Search:
+173	qgc_source_zh_CN.ts	MavlinkActions
+174	qgc_source_zh_CN.ts	Save to SD card specified for application data. But no SD card present. Using internal storage.
+175	qgc_source_zh_CN.ts	Save to SD card specified for application data. But SD card is write protected. Using internal storage.
+176	qgc_source_zh_CN.ts	(Partial)
+177	qgc_source_zh_CN.ts	(Test Only)
+178	qgc_source_zh_CN.ts	Armed
+179	qgc_source_zh_CN.ts	One or more vehicle components require setup prior to flight.
+180	qgc_source_zh_CN.ts	Autotune: initializing
+181	qgc_source_zh_CN.ts	Autotune: roll
+182	qgc_source_zh_CN.ts	Autotune: pitch
+183	qgc_source_zh_CN.ts	Autotune: yaw
+184	qgc_source_zh_CN.ts	Wait for disarm
+185	qgc_source_zh_CN.ts	Land and disarm the vehicle in order to apply the parameters.
+186	qgc_source_zh_CN.ts	Autotune: in progress
+187	qgc_source_zh_CN.ts	Autotune: Success
+188	qgc_source_zh_CN.ts	Autotune successful.
+189	qgc_source_zh_CN.ts	Autotune: Unknown error
+190	qgc_source_zh_CN.ts	Autotune: Failed
+191	qgc_source_zh_CN.ts	Autotune: Ack error %1
+192	qgc_source_zh_CN.ts	Autotune: Not performed
+193	qgc_source_zh_CN.ts	Start AutoTune
+194	qgc_source_zh_CN.ts	WARNING!         The auto-tuning procedure should be executed with caution and requires the vehicle to fly stable enough before attempting the procedure!          Before starting the auto-tuning process, make sure that:          1. You have read the auto-tuning guide and have followed the preliminary steps          2. The current control gains are good enough to stabilize the drone in presence of medium disturbances          3. You are ready to abort the auto-tuning sequence by moving the RC sticks, if anything unexpected happens.          Click Ok to start the auto-tuning process.
+195	qgc_source_zh_CN.ts	Not Mapped
+196	qgc_source_zh_CN.ts	Battery %1
+197	qgc_source_zh_CN.ts	Status
+198	qgc_json_zh_CN.ts	Charge State
+199	qgc_json_zh_CN.ts	Voltage
+200	qgc_json_zh_CN.ts	Temperature
+201	qgc_source_zh_CN.ts	Battery Display
+202	qgc_source_zh_CN.ts	Value
+203	qgc_source_zh_CN.ts	Coloring
+204	qgc_source_zh_CN.ts	Low
+205	qgc_source_zh_CN.ts	Critical
+206	qgc_source_zh_CN.ts	Vehicle Power
+207	qgc_source_zh_CN.ts	Configure
+208	qgc_source_zh_CN.ts	Empty Plan
+209	qgc_source_zh_CN.ts	Bluetooth Link Settings
+210	qgc_source_zh_CN.ts	Device
+211	qgc_source_zh_CN.ts	Address
+212	qgc_source_zh_CN.ts	Bluetooth Devices
+213	qgc_source_zh_CN.ts	Scan
+214	qgc_source_zh_CN.ts	Socket is not connected
+215	qgc_source_zh_CN.ts	Socket is not Writable
+216	qgc_source_zh_CN.ts	Could Not Send Data - Write Failed: %1
+217	qgc_source_zh_CN.ts	Could Not Send Data - Write Returned 0 Bytes
+218	qgc_source_zh_CN.ts	Write failed: %1
+219	qgc_source_zh_CN.ts	Radio did not respond to command mode
+220	qgc_source_zh_CN.ts	Radio did not respond to ATI2 command
+221	qgc_source_zh_CN.ts	Radio did not return board id
+222	qgc_source_zh_CN.ts	Found unsupported bootloader version: %1
+223	qgc_source_zh_CN.ts	Erase failed: %1
+224	qgc_source_zh_CN.ts	Get Board Id:
+225	qgc_source_zh_CN.ts	Internal Error: Parameter MetaData major must be 1
+226	qgc_source_zh_CN.ts	This Pattern does not support Presets.
+227	qgc_source_zh_CN.ts	%1 does not support loading this complex mission item type: %2:%3
+228	qgc_source_zh_CN.ts	Font Point Size 10
+229	qgc_source_zh_CN.ts	Default font width:
+230	qgc_source_zh_CN.ts	Font Point Size 10.5
+231	qgc_source_zh_CN.ts	Default font height:
+232	qgc_source_zh_CN.ts	Font Point Size 11
+233	qgc_source_zh_CN.ts	Default font pixel size:
+234	qgc_source_zh_CN.ts	Font Point Size 11.5
+235	qgc_source_zh_CN.ts	Default font point size:
+236	qgc_source_zh_CN.ts	Font Point Size 12
+237	qgc_source_zh_CN.ts	QML Screen Desktop:
+238	qgc_source_zh_CN.ts	Font Point Size 12.5
+239	qgc_source_zh_CN.ts	QML Screen Size:
+240	qgc_source_zh_CN.ts	Font Point Size 13
+241	qgc_source_zh_CN.ts	QML Pixel Density:
+242	qgc_source_zh_CN.ts	Font Point Size 13.5
+243	qgc_source_zh_CN.ts	QML Pixel Ratio:
+244	qgc_source_zh_CN.ts	Font Point Size 14
+245	qgc_source_zh_CN.ts	Default Point:
+246	qgc_source_zh_CN.ts	Font Point Size 14.5
+247	qgc_source_zh_CN.ts	Computed Font Height:
+248	qgc_source_zh_CN.ts	Font Point Size 15
+249	qgc_source_zh_CN.ts	Computed Screen Height:
+250	qgc_source_zh_CN.ts	Font Point Size 15.5
+251	qgc_source_zh_CN.ts	Computed Screen Width:
+252	qgc_source_zh_CN.ts	Font Point Size 16
+253	qgc_source_zh_CN.ts	Desktop Available Width:
+254	qgc_source_zh_CN.ts	Font Point Size 16.5
+255	qgc_source_zh_CN.ts	Desktop Available Height:
+256	qgc_source_zh_CN.ts	Font Point Size 17
+257	qgc_source_zh_CN.ts	Generic Initial checks
+258	qgc_source_zh_CN.ts	Station Mode
+259	qgc_source_zh_CN.ts	WiFi Channel
+260	qgc_source_zh_CN.ts	Coordinate System
+261	qgc_source_zh_CN.ts	Geographic
+262	qgc_source_zh_CN.ts	Universal Transverse Mercator
+263	qgc_source_zh_CN.ts	Military Grid Reference
+264	qgc_source_zh_CN.ts	Vehicle Position
+265	qgc_json_zh_CN.ts	Latitude
+266	qgc_source_zh_CN.ts	Move
+267	qgc_source_zh_CN.ts	Zone
+268	qgc_source_zh_CN.ts	errno %1
+269	qgc_source_zh_CN.ts	List directory failed
+270	qgc_source_zh_CN.ts	Download failed
+271	qgc_source_zh_CN.ts	Radius
+272	qgc_source_zh_CN.ts	Use loiter to altitude
+273	qgc_source_zh_CN.ts	Distance
+274	qgc_source_zh_CN.ts	* Approximate glide slope altitudes.
+275	qgc_source_zh_CN.ts	Landing Area
+276	qgc_source_zh_CN.ts	Restart application for changes to take effect.
+277	qgc_source_zh_CN.ts	Other
+278	qgc_source_zh_CN.ts	Default
+279	qgc_source_zh_CN.ts	ArduPilot
+280	qgc_source_zh_CN.ts	Generic
+281	qgc_source_zh_CN.ts	Unknown
+282	qgc_source_zh_CN.ts	Firmware file has invalid key: %1
+283	qgc_source_zh_CN.ts	Plug in your device
+284	qgc_source_zh_CN.ts	via USB to
+285	qgc_source_zh_CN.ts	start
+286	qgc_source_zh_CN.ts	firmware upgrade.
+287	qgc_source_zh_CN.ts	If upgrade failed, make sure to connect
+288	qgc_source_zh_CN.ts	directly
+289	qgc_source_zh_CN.ts	to a powered USB port on your computer, not through a USB hub.
+290	qgc_source_zh_CN.ts	Also make sure you are only powered via USB
+291	qgc_source_zh_CN.ts	not battery
+292	qgc_source_zh_CN.ts	disconnected
+293	qgc_source_zh_CN.ts	prior to firmware upgrade.
+294	qgc_source_zh_CN.ts	Please unplug your Pixhawk and/or Radio from USB.
+295	qgc_source_zh_CN.ts	Firmware Files (*.px4 *.apj *.bin *.ihx)
+296	qgc_source_zh_CN.ts	You must choose a board type.
+297	qgc_source_zh_CN.ts	No firmware was found for the current selection.
+298	qgc_source_zh_CN.ts	Standard Version (stable)
+299	qgc_source_zh_CN.ts	Flash ChibiOS Bootloader
+300	qgc_source_zh_CN.ts	%1 complex item version %2 not supported
+301	qgc_source_zh_CN.ts	Some Modes Hidden
+302	qgc_source_zh_CN.ts	Edit Displayed Flight Modes
+303	qgc_source_zh_CN.ts	Flight Modes
+304	qgc_source_zh_CN.ts	N/A
+305	qgc_source_zh_CN.ts	RTL Altitude
+306	qgc_source_zh_CN.ts	Land Descent Rate:
+307	qgc_source_zh_CN.ts	Precision Landing
+308	qgc_source_zh_CN.ts	R
+309	qgc_source_zh_CN.ts	Orbit at location
+310	qgc_source_zh_CN.ts	ROI at location
+311	qgc_source_zh_CN.ts	Set home here
+312	qgc_source_zh_CN.ts	Set Estimator Origin
+313	qgc_source_zh_CN.ts	Set Heading
+314	qgc_source_zh_CN.ts	Lat: %1
+315	qgc_source_zh_CN.ts	Lon: %1
+316	qgc_source_zh_CN.ts	Edit ROI Position
+317	qgc_source_zh_CN.ts	Cancel ROI
+318	qgc_source_zh_CN.ts	Edit Position
+319	qgc_source_zh_CN.ts	Flight Plan complete
+320	qgc_source_zh_CN.ts	&lt;None&gt;
+321	qgc_source_zh_CN.ts	General
+322	qgc_source_zh_CN.ts	Use Preflight Checklist
+323	qgc_source_zh_CN.ts	Enforce Preflight Checklist
+324	qgc_source_zh_CN.ts	Enable Multi-Vehicle Panel
+325	qgc_source_zh_CN.ts	Keep Map Centered On Vehicle
+326	qgc_source_zh_CN.ts	Show Telemetry Log Replay Status Bar
+327	qgc_source_zh_CN.ts	Show simple camera controls (DIGICAM_CONTROL)
+328	qgc_source_zh_CN.ts	Update return to home position based on device location.
+329	qgc_source_zh_CN.ts	Guided Commands
+330	qgc_source_zh_CN.ts	Minimum Altitude
+331	qgc_source_zh_CN.ts	Go To Location Max Distance
+332	qgc_source_zh_CN.ts	Loiter Radius in Forward Flight Guided Mode
+333	qgc_source_zh_CN.ts	Require Confirmation for Go To Location in Guided Mode
+334	qgc_source_zh_CN.ts	MAVLink Actions
+335	qgc_source_zh_CN.ts	Action JSON files should be created in the &apos;%1&apos; folder.
+336	qgc_source_zh_CN.ts	Fly View Actions
+337	qgc_source_zh_CN.ts	Joystick Actions
+338	qgc_source_zh_CN.ts	Virtual Joystick
+339	qgc_source_zh_CN.ts	Enabled
+340	qgc_json_zh_CN.ts	Auto-Center Throttle
+341	qgc_source_zh_CN.ts	Left-Handed Mode (swap sticks)
+342	qgc_source_zh_CN.ts	Instrument Panel
+343	qgc_json_zh_CN.ts	Show additional heading indicators on Compass
+344	qgc_json_zh_CN.ts	Lock Compass Nose-Up
+345	qgc_source_zh_CN.ts	3D View
+346	qgc_source_zh_CN.ts	3D Map File:
+347	qgc_source_zh_CN.ts	Clear
+348	qgc_source_zh_CN.ts	Select File
+349	qgc_source_zh_CN.ts	OpenStreetMap files (*.osm)
+350	qgc_source_zh_CN.ts	Select map file
+351	qgc_source_zh_CN.ts	Average Building Level Height
+352	qgc_source_zh_CN.ts	Vehicles Altitude Bias
+353	qgc_source_zh_CN.ts	Disconnect
+354	qgc_source_zh_CN.ts	Downloading
+355	qgc_source_zh_CN.ts	Click anywhere to hide
+356	qgc_source_zh_CN.ts	Fly
+357	qgc_source_zh_CN.ts	Selected:
+358	qgc_source_zh_CN.ts	Multi Vehicle Selection
+359	qgc_source_zh_CN.ts	Select All
+360	qgc_source_zh_CN.ts	Deselect All
+361	qgc_source_zh_CN.ts	Multi Vehicle Actions
+362	qgc_source_zh_CN.ts	Arm
+363	qgc_source_zh_CN.ts	Disarm
+364	qgc_source_zh_CN.ts	Start
+365	qgc_source_zh_CN.ts	Pause
+366	qgc_source_zh_CN.ts	Double-click to exit full screen
+367	qgc_source_zh_CN.ts	GCS
+368	qgc_source_zh_CN.ts	is requesting control
+369	qgc_source_zh_CN.ts	Allow &lt;br&gt; takeover
+370	qgc_source_zh_CN.ts	Ignoring automatically in
+371	qgc_source_zh_CN.ts	seconds
+372	qgc_source_zh_CN.ts	Ignore
+373	qgc_source_zh_CN.ts	Reverting back to takeover not allowed if GCS
+374	qgc_source_zh_CN.ts	doesn&apos;t take control in
+375	qgc_source_zh_CN.ts	seconds ...
+376	qgc_source_zh_CN.ts	System in control:
+377	qgc_source_zh_CN.ts	This GCS
+378	qgc_source_zh_CN.ts	Takeover allowed
+379	qgc_source_zh_CN.ts	Takeover NOT allowed
+380	qgc_source_zh_CN.ts	Send Control Request:
+381	qgc_source_zh_CN.ts	Change takeover condition:
+382	qgc_source_zh_CN.ts	Request sent:
+383	qgc_source_zh_CN.ts	Allow takeover
+384	qgc_source_zh_CN.ts	Adquire Control
+385	qgc_source_zh_CN.ts	Send Request
+386	qgc_source_zh_CN.ts	Request Timeout (sec):
+387	qgc_source_zh_CN.ts	Change
+388	qgc_source_zh_CN.ts	This GCS Mavlink System ID:
+389	qgc_source_zh_CN.ts	RTK
+390	qgc_source_zh_CN.ts	--.--
+391	qgc_source_zh_CN.ts	Vehicle GPS Status
+392	qgc_source_zh_CN.ts	Satellites
+393	qgc_json_zh_CN.ts	GPS Lock
+394	qgc_json_zh_CN.ts	HDOP
+395	qgc_json_zh_CN.ts	VDOP
+396	qgc_json_zh_CN.ts	Course Over Ground
+397	qgc_source_zh_CN.ts	RTK GPS Status
+398	qgc_source_zh_CN.ts	Survey-in Active
+399	qgc_source_zh_CN.ts	RTK Streaming
+400	qgc_source_zh_CN.ts	Duration
+401	qgc_source_zh_CN.ts	Accuracy
+402	qgc_source_zh_CN.ts	Current Accuracy
+403	qgc_source_zh_CN.ts	RTK GPS Settings
+404	qgc_source_zh_CN.ts	AutoConnect
+405	qgc_source_zh_CN.ts	Survey-In
+406	qgc_source_zh_CN.ts	Specify position
+407	qgc_source_zh_CN.ts	Accuracy (u-blox only)
+408	qgc_source_zh_CN.ts	Min Duration
+409	qgc_source_zh_CN.ts	Current Base Position
+410	qgc_source_zh_CN.ts	Save
+411	qgc_source_zh_CN.ts	Not Yet Valid
+412	qgc_source_zh_CN.ts	Units
+413	qgc_source_zh_CN.ts	Save application data to SD Card
+414	qgc_source_zh_CN.ts	&lt;default location&gt;
+415	qgc_source_zh_CN.ts	Brand Image
+416	qgc_source_zh_CN.ts	Reset
+417	qgc_source_zh_CN.ts	GeoFence supports version %1
+418	qgc_source_zh_CN.ts	Invalid Filename.
+419	qgc_source_zh_CN.ts	Invalid Directory.
+420	qgc_source_zh_CN.ts	Images have already been tagged. Existing images will be removed.
+421	qgc_source_zh_CN.ts	The save folder already contains images.
+422	qgc_source_zh_CN.ts	Select log file
+423	qgc_source_zh_CN.ts	Select image directory
+424	qgc_source_zh_CN.ts	/TAGGED
+425	qgc_source_zh_CN.ts	Cancel Tagging
+426	qgc_source_zh_CN.ts	Geotagging failed. Couldn&apos;t extract time from image: %1
+427	qgc_source_zh_CN.ts	Calibration failed: No triggers or images available.
+428	qgc_source_zh_CN.ts	Calibration failed: No matching triggers found for images.
+429	qgc_source_zh_CN.ts	Geotagging failed. Couldn&apos;t open an image.
+430	qgc_source_zh_CN.ts	Tagging cancelled
+431	qgc_source_zh_CN.ts	&lt;br&gt; Controls
+432	qgc_source_zh_CN.ts	Yaw &lt;br&gt; Follow
+433	qgc_source_zh_CN.ts	Yaw &lt;br&gt; Lock
+434	qgc_source_zh_CN.ts	Center
+435	qgc_source_zh_CN.ts	Tilt 90
+436	qgc_source_zh_CN.ts	Point &lt;br&gt; Home
+437	qgc_source_zh_CN.ts	Retract
+438	qgc_source_zh_CN.ts	Release &lt;br&gt; Control
+439	qgc_source_zh_CN.ts	Acquire &lt;br&gt; Control
+440	qgc_source_zh_CN.ts	Active &lt;br&gt; Gimbal:
+441	qgc_source_zh_CN.ts	Select &lt;br&gt; Gimbal
+442	qgc_source_zh_CN.ts	Settings
+443	qgc_source_zh_CN.ts	Control type:
+444	qgc_source_zh_CN.ts	Horizontal FOV
+445	qgc_source_zh_CN.ts	Vertical FOV
+446	qgc_source_zh_CN.ts	Max speed:
+447	qgc_source_zh_CN.ts	Joystick buttons speed:
+448	qgc_source_zh_CN.ts	Show gimbal Azimuth indicator in map
+449	qgc_source_zh_CN.ts	Use Azimuth instead of local yaw on top toolbar indicator
+450	qgc_source_zh_CN.ts	Show Acquire/Release control button
+451	qgc_source_zh_CN.ts	Retracted
+452	qgc_source_zh_CN.ts	Yaw locked
+453	qgc_source_zh_CN.ts	Yaw follow
+454	qgc_source_zh_CN.ts	P:
+455	qgc_source_zh_CN.ts	Az:
+456	qgc_source_zh_CN.ts	Y:
+457	qgc_source_zh_CN.ts	Slide to confirm
+458	qgc_source_zh_CN.ts	EMERGENCY STOP
+459	qgc_source_zh_CN.ts	Return
+460	qgc_source_zh_CN.ts	Gripper Function
+461	qgc_source_zh_CN.ts	Change Loiter Radius
+462	qgc_source_zh_CN.ts	Change Max Ground Speed
+463	qgc_source_zh_CN.ts	Change Airspeed
+464	qgc_source_zh_CN.ts	ROI
+465	qgc_source_zh_CN.ts	Set Estimator origin
+466	qgc_source_zh_CN.ts	Set Flight Mode
+467	qgc_source_zh_CN.ts	Change Heading
+468	qgc_source_zh_CN.ts	Arm the vehicle.
+469	qgc_source_zh_CN.ts	WARNING: This will force arming of the vehicle bypassing any safety checks.
+470	qgc_source_zh_CN.ts	Disarm the vehicle
+471	qgc_source_zh_CN.ts	WARNING: THIS WILL STOP ALL MOTORS. IF VEHICLE IS CURRENTLY IN THE AIR IT WILL CRASH.
+472	qgc_source_zh_CN.ts	Takeoff from ground and start the current mission.
+473	qgc_source_zh_CN.ts	Continue the mission from the current waypoint.
+474	qgc_source_zh_CN.ts	Change the maximum horizontal cruise speed.
+475	qgc_source_zh_CN.ts	Change the equivalent airspeed setpoint.
+476	qgc_source_zh_CN.ts	Move the vehicle to the specified location.
+477	qgc_source_zh_CN.ts	Transition VTOL to fixed wing flight.
+478	qgc_source_zh_CN.ts	Make the specified location the estimator origin.
+479	qgc_source_zh_CN.ts	Set the vehicle flight mode to %1
+480	qgc_source_zh_CN.ts	Set the vehicle heading towards the specified location.
+481	qgc_source_zh_CN.ts	_activeVehicle(%1) _vehicleArmed(%2) guidedModeSupported(%3) _vehicleFlying(%4) _vehicleWasFlying(%5) _vehicleInRTLMode(%6) pauseVehicleSupported(%7) _vehiclePaused(%8) _flightMode(%9) _missionItemCount(%10) roiSupported(%11) orbitSupported(%12) _missionActive(%13) _hideROI(%14) _hideOrbit(%15)
+482	qgc_source_zh_CN.ts	Height (rel)
+483	qgc_source_zh_CN.ts	Airspeed
+484	qgc_json_zh_CN.ts	Speed
+485	qgc_source_zh_CN.ts	Alt (rel)
+486	qgc_source_zh_CN.ts	QGroundControl User Guide
+487	qgc_source_zh_CN.ts	+
+488	qgc_source_zh_CN.ts	Icon
+489	qgc_source_zh_CN.ts	Telemetry
+490	qgc_source_zh_CN.ts	Group
+491	qgc_source_zh_CN.ts	Size
+492	qgc_source_zh_CN.ts	Type
+493	qgc_source_zh_CN.ts	Specify the color you want to apply based on value ranges. The color will be applied to the icon if available, otherwise to the value itself.
+494	qgc_source_zh_CN.ts	No Action
+495	qgc_source_zh_CN.ts	Gimbal Yaw Follow
+496	qgc_source_zh_CN.ts	Emergency Stop
+497	qgc_source_zh_CN.ts	Gripper Open
+498	qgc_source_zh_CN.ts	Landing gear deploy
+499	qgc_source_zh_CN.ts	Landing gear retract
+500	qgc_source_zh_CN.ts	Motor Interlock enable
+501	qgc_source_zh_CN.ts	Motor Interlock disable
+502	qgc_source_zh_CN.ts	Next Video Stream
+503	qgc_source_zh_CN.ts	Repeat
+504	qgc_source_zh_CN.ts	No firmware support
+505	qgc_source_zh_CN.ts	Skip
+506	qgc_source_zh_CN.ts	No
+507	qgc_source_zh_CN.ts	Enabled:
+508	qgc_source_zh_CN.ts	Unable to open file: %1 error: $%2
+509	qgc_source_zh_CN.ts	Unable to parse KML file: %1 error: %2 line: %3
+510	qgc_source_zh_CN.ts	No supported type found in KML file.
+511	qgc_source_zh_CN.ts	Unable to find Polygon node in KML
+512	qgc_source_zh_CN.ts	Internal error: Unable to find coordinates node in KML
+513	qgc_source_zh_CN.ts	Unable to find LineString node in KML
+514	qgc_source_zh_CN.ts	KML file load failed. %1
+515	qgc_source_zh_CN.ts	Fixed Wing Landing Pattern: Setting the loiter and landing altitudes with different settings for altitude relative is no longer supported. Both have been set to relative altitude. Be sure to adjust/check your plan prior to flight.
+516	qgc_source_zh_CN.ts	Signing Failure
+517	qgc_source_zh_CN.ts	Signing signature mismatch
+518	qgc_source_zh_CN.ts	Connect not allowed: %1
+519	qgc_source_zh_CN.ts	Mock Link
+520	qgc_source_zh_CN.ts	Log Replay
+521	qgc_source_zh_CN.ts	Pixhawk
+522	qgc_source_zh_CN.ts	SiK Radio
+523	qgc_source_zh_CN.ts	LibrePilot
+524	qgc_source_zh_CN.ts	UDP
+525	qgc_source_zh_CN.ts	Zero-Conf
+526	qgc_source_zh_CN.ts	NMEA GPS
+527	qgc_source_zh_CN.ts	Disabled
+528	qgc_source_zh_CN.ts	UDP Port
+529	qgc_source_zh_CN.ts	Serial &lt;none available&gt;
+530	qgc_source_zh_CN.ts	Baudrate
+531	qgc_source_zh_CN.ts	NMEA stream UDP port
+532	qgc_source_zh_CN.ts	Links
+533	qgc_source_zh_CN.ts	Delete Link
+534	qgc_source_zh_CN.ts	Are you sure you want to delete &apos;%1&apos;?
+535	qgc_source_zh_CN.ts	Edit Link
+536	qgc_source_zh_CN.ts	Name
+537	qgc_source_zh_CN.ts	Enter name
+538	qgc_source_zh_CN.ts	Automatically Connect on Start
+539	qgc_source_zh_CN.ts	Available
+540	qgc_source_zh_CN.ts	You must select at least one log file to download.
+541	qgc_source_zh_CN.ts	Select save directory
+542	qgc_source_zh_CN.ts	Log Replay Link Error
+543	qgc_source_zh_CN.ts	Link: %1, %2.
+544	qgc_source_zh_CN.ts	Log File
+545	qgc_source_zh_CN.ts	Browse
+546	qgc_source_zh_CN.ts	Telemetry Logs (*.%1)
+547	qgc_source_zh_CN.ts	All Files (*)
+548	qgc_source_zh_CN.ts	You must close all connections prior to replaying a log.
+549	qgc_source_zh_CN.ts	Connect not allowed during Flight Data replay.
+550	qgc_source_zh_CN.ts	Unable to seek to new position
+551	qgc_source_zh_CN.ts	Attempt to load new log while log being played
+552	qgc_source_zh_CN.ts	Unable to open log file: &apos;%1&apos;, error: %2
+553	qgc_source_zh_CN.ts	The log file &apos;%1&apos; is corrupt or empty.
+554	qgc_source_zh_CN.ts	Gyro
+555	qgc_source_zh_CN.ts	Accelerometer
+556	qgc_source_zh_CN.ts	Magnetometer
+557	qgc_source_zh_CN.ts	Absolute pressure
+558	qgc_source_zh_CN.ts	Differential pressure
+559	qgc_source_zh_CN.ts	GPS
+560	qgc_source_zh_CN.ts	Optical flow
+561	qgc_source_zh_CN.ts	Computer vision position
+562	qgc_source_zh_CN.ts	Laser based position
+563	qgc_source_zh_CN.ts	External ground truth
+564	qgc_source_zh_CN.ts	Angular rate control
+565	qgc_source_zh_CN.ts	Attitude stabilization
+566	qgc_source_zh_CN.ts	Yaw position
+567	qgc_source_zh_CN.ts	Z/altitude control
+568	qgc_source_zh_CN.ts	X/Y position control
+569	qgc_source_zh_CN.ts	Motor outputs / control
+570	qgc_source_zh_CN.ts	RC receiver
+571	qgc_source_zh_CN.ts	Gyro 2
+572	qgc_source_zh_CN.ts	Accelerometer 2
+573	qgc_source_zh_CN.ts	Magnetometer 2
+574	qgc_source_zh_CN.ts	GeoFence
+575	qgc_source_zh_CN.ts	AHRS
+576	qgc_source_zh_CN.ts	Terrain
+577	qgc_source_zh_CN.ts	Motors reversed
+578	qgc_source_zh_CN.ts	Logging
+579	qgc_source_zh_CN.ts	Battery
+580	qgc_source_zh_CN.ts	Proximity
+581	qgc_source_zh_CN.ts	Satellite Communication
+582	qgc_source_zh_CN.ts	Pre-Arm Check
+583	qgc_source_zh_CN.ts	Avoidance/collision prevention
+584	qgc_source_zh_CN.ts	Propulsion
+585	qgc_source_zh_CN.ts	Unknown sensor
+586	qgc_source_zh_CN.ts	Scale:
+587	qgc_source_zh_CN.ts	Enter Commands here...
+588	qgc_source_zh_CN.ts	Send
+589	qgc_source_zh_CN.ts	5 Sec
+590	qgc_source_zh_CN.ts	Inspect real time MAVLink messages.
+591	qgc_source_zh_CN.ts	Hz
+592	qgc_source_zh_CN.ts	Set Rate:
+593	qgc_source_zh_CN.ts	1Hz
+594	qgc_source_zh_CN.ts	2Hz
+595	qgc_source_zh_CN.ts	3Hz
+596	qgc_source_zh_CN.ts	4Hz
+597	qgc_source_zh_CN.ts	5Hz
+598	qgc_source_zh_CN.ts	6Hz
+599	qgc_source_zh_CN.ts	7Hz
+600	qgc_source_zh_CN.ts	8Hz
+601	qgc_source_zh_CN.ts	9Hz
+602	qgc_source_zh_CN.ts	10Hz
+603	qgc_source_zh_CN.ts	25Hz
+604	qgc_source_zh_CN.ts	50Hz
+605	qgc_source_zh_CN.ts	100Hz
+606	qgc_source_zh_CN.ts	Unable to save telemetry log. Application save directory is not set.
+607	qgc_source_zh_CN.ts	Unable to save telemetry log. Telemetry save directory &quot;%1&quot; does not exist.
+608	qgc_source_zh_CN.ts	Ready To Fly
+609	qgc_source_zh_CN.ts	Not Ready
+610	qgc_source_zh_CN.ts	Flying
+611	qgc_source_zh_CN.ts	Landing
+612	qgc_source_zh_CN.ts	FW(vtol)
+613	qgc_source_zh_CN.ts	MR(vtol)
+614	qgc_source_zh_CN.ts	Sensor Status
+615	qgc_source_zh_CN.ts	Comms Lost
+616	qgc_source_zh_CN.ts	Disconnected - Click to manually connect
+617	qgc_source_zh_CN.ts	Force Arm
+618	qgc_source_zh_CN.ts	Vehicle Messages
+619	qgc_source_zh_CN.ts	Overall Status
+620	qgc_source_zh_CN.ts	Edit Parameter
+621	qgc_source_zh_CN.ts	Vehicle Parameters
+622	qgc_source_zh_CN.ts	Vehicle Configuration
+623	qgc_source_zh_CN.ts	Transition to Multi-Rotor
+624	qgc_source_zh_CN.ts	Transition to Fixed Wing
+625	qgc_source_zh_CN.ts	Select Link to Connect
+626	qgc_source_zh_CN.ts	No Links Configured
+627	qgc_json_zh_CN.ts	Connected
+628	qgc_source_zh_CN.ts	Communication Links
+629	qgc_source_zh_CN.ts	Comm Links
+630	qgc_source_zh_CN.ts	Analyze Tools
+631	qgc_source_zh_CN.ts	Application Settings
+632	qgc_source_zh_CN.ts	Close %1
+633	qgc_source_zh_CN.ts	You have a mission edit in progress which has not been saved/sent. If you close you will lose changes. Are you sure you want to close?
+634	qgc_source_zh_CN.ts	You have pending parameter updates to a vehicle. If you close you will lose changes. Are you sure you want to close?
+635	qgc_source_zh_CN.ts	There are still active connections to vehicles. Are you sure you want to exit?
+636	qgc_source_zh_CN.ts	Debug Touch Areas
+637	qgc_source_zh_CN.ts	Touch Area display toggled
+638	qgc_source_zh_CN.ts	Advanced Mode
+639	qgc_source_zh_CN.ts	Turn off Advanced Mode?
+640	qgc_source_zh_CN.ts	Plan Flight
+641	qgc_source_zh_CN.ts	%1 Version
+642	qgc_source_zh_CN.ts	Exit
+643	qgc_source_zh_CN.ts	Vehicle Error
+644	qgc_source_zh_CN.ts	Additional errors received
+645	qgc_source_zh_CN.ts	km
+646	qgc_source_zh_CN.ts	Elevation Provider
+647	qgc_source_zh_CN.ts	Offline Maps
+648	qgc_source_zh_CN.ts	Download map tiles for use when offline
+649	qgc_source_zh_CN.ts	Add New Set
+650	qgc_source_zh_CN.ts	Add
+651	qgc_source_zh_CN.ts	Import Map Tiles
+652	qgc_source_zh_CN.ts	Import
+653	qgc_source_zh_CN.ts	Export Map Tiles
+654	qgc_source_zh_CN.ts	Export
+655	qgc_source_zh_CN.ts	Exporting
+656	qgc_source_zh_CN.ts	Importing
+657	qgc_source_zh_CN.ts	Tokens
+658	qgc_source_zh_CN.ts	Allows access to additional providers
+659	qgc_source_zh_CN.ts	Mapbox
+660	qgc_source_zh_CN.ts	Esri
+661	qgc_source_zh_CN.ts	VWorld
+662	qgc_source_zh_CN.ts	Mapbox Login
+663	qgc_source_zh_CN.ts	Account
+664	qgc_source_zh_CN.ts	Map Style
+665	qgc_json_zh_CN.ts	Custom Map URL
+666	qgc_source_zh_CN.ts	URL with {x} {y} {z} or {zoom} substitutions
+667	qgc_source_zh_CN.ts	Server URL
+668	qgc_source_zh_CN.ts	Tile Cache
+669	qgc_source_zh_CN.ts	Tile Sets (*.%1)
+670	qgc_source_zh_CN.ts	Export Selected Tile Sets
+671	qgc_source_zh_CN.ts	Export Tiles
+672	qgc_source_zh_CN.ts	Import TileSets
+673	qgc_source_zh_CN.ts	Import Tiles
+674	qgc_source_zh_CN.ts	Append to existing sets
+675	qgc_source_zh_CN.ts	Replace existing sets
+676	qgc_source_zh_CN.ts	Error Message
+677	qgc_source_zh_CN.ts	Failed to load custom actions file: `%1` error: `%2`
+678	qgc_source_zh_CN.ts	Custom actions file - incorrect format: %1
+679	qgc_source_zh_CN.ts	Custom actions file - incorrect format: JsonValue not an object
+680	qgc_source_zh_CN.ts	Support for Fly View custom actions has changed. The location of the files has changed. You will need to setup up your settings again from Fly View Settings.
+681	qgc_source_zh_CN.ts	Support for Joystick custom actions has changed. The format and location of the files has changed. New setting is available from Fly View Settings. File format is documented in user guide. Delete the %1 file to disable this warning
+682	qgc_source_zh_CN.ts	Select Mission Command
+683	qgc_source_zh_CN.ts	Category:
+684	qgc_source_zh_CN.ts	Initial Waypoint Alt
+685	qgc_source_zh_CN.ts	The following speed values are used to calculate total mission time. They do not affect the flight speed for the mission.
+686	qgc_source_zh_CN.ts	Cruise speed
+687	qgc_source_zh_CN.ts	Custom
+688	qgc_source_zh_CN.ts	Upwards
+689	qgc_source_zh_CN.ts	Downwards
+690	qgc_source_zh_CN.ts	Forwards
+691	qgc_source_zh_CN.ts	Backwards
+692	qgc_source_zh_CN.ts	Leftwards
+693	qgc_source_zh_CN.ts	Rightwards
+694	qgc_source_zh_CN.ts	Axis
+695	qgc_source_zh_CN.ts	Mock Link Settings
+696	qgc_source_zh_CN.ts	PX4 Vehicle
+697	qgc_source_zh_CN.ts	APM ArduCopter Vehicle
+698	qgc_source_zh_CN.ts	APM ArduPlane Vehicle
+699	qgc_source_zh_CN.ts	APM ArduSub Vehicle
+700	qgc_source_zh_CN.ts	APM ArduRover Vehicle
+701	qgc_source_zh_CN.ts	Generic Vehicle
+702	qgc_source_zh_CN.ts	Stop One MockLink
+703	qgc_source_zh_CN.ts	Send Status Text and Voice
+704	qgc_source_zh_CN.ts	Increment Vehicle Id
+705	qgc_source_zh_CN.ts	Firmware
+706	qgc_source_zh_CN.ts	PX4 Pro
+707	qgc_source_zh_CN.ts	Generic MAVLink
+708	qgc_source_zh_CN.ts	Vehicle Type
+709	qgc_source_zh_CN.ts	ArduCopter
+710	qgc_source_zh_CN.ts	ArduPlane
+711	qgc_source_zh_CN.ts	&lt;br /&gt;No motors are assigned yet. By saying yes, all motors will be assigned to the first %1 channels of the selected output (%2) (you can also first assign all motors, then start the identification).&lt;br /&gt;
+712	qgc_source_zh_CN.ts	&lt;br /&gt;Motors are currently assigned to a different output. By saying yes, all motors will be reassigned to the first %1 channels of the selected output (%2).&lt;br /&gt;
+713	qgc_source_zh_CN.ts	Not all motors are assigned yet. Either clear all existing assignments or assign all motors to an output.
+714	qgc_source_zh_CN.ts	This will automatically spin individual motors at 15% thrust.&lt;br /&gt;&lt;br /&gt; &lt;b&gt;Warning: Only proceed if you removed all propellers&lt;/b&gt;.&lt;br /&gt; %1 &lt;br /&gt; The procedure is as following:&lt;br /&gt; - After confirming, the first motor starts to spin for 0.5 seconds.&lt;br /&gt; - Then click on the motor that was spinning.&lt;br /&gt; - The above steps are repeated for all motors.&lt;br /&gt; - The motor output functions will automatically be reassigned by the selected order.&lt;br /&gt; &lt;br /&gt; Do you wish to proceed?
+715	qgc_source_zh_CN.ts	Warning: Unable to determine motor count
+716	qgc_source_zh_CN.ts	%
+717	qgc_source_zh_CN.ts	Make sure you remove all props.
+718	qgc_source_zh_CN.ts	All
+719	qgc_source_zh_CN.ts	Careful : Motors are enabled
+720	qgc_source_zh_CN.ts	Propellers are removed - Enable slider and motors
+721	qgc_source_zh_CN.ts	System Wide Tile Cache
+722	qgc_source_zh_CN.ts	Zoom Levels:
+723	qgc_source_zh_CN.ts	Total:
+724	qgc_source_zh_CN.ts	Unique:
+725	qgc_source_zh_CN.ts	Downloaded:
+726	qgc_source_zh_CN.ts	Error Count:
+727	qgc_source_zh_CN.ts	Size:
+728	qgc_source_zh_CN.ts	Tile Count:
+729	qgc_source_zh_CN.ts	Resume Download
+730	qgc_source_zh_CN.ts	Cancel Download
+731	qgc_source_zh_CN.ts	Delete
+732	qgc_source_zh_CN.ts	Ok
+733	qgc_source_zh_CN.ts	Close
+734	qgc_source_zh_CN.ts	Cancel
+735	qgc_source_zh_CN.ts	Show zoom previews
+736	qgc_source_zh_CN.ts	Min Zoom: %1
+737	qgc_source_zh_CN.ts	Max Zoom: %1
+738	qgc_source_zh_CN.ts	Name:
+739	qgc_source_zh_CN.ts	Map type:
+740	qgc_source_zh_CN.ts	Fetch elevation data
+741	qgc_source_zh_CN.ts	Min/Max Zoom Levels
+742	qgc_source_zh_CN.ts	Est Size:
+743	qgc_source_zh_CN.ts	Too many tiles
+744	qgc_source_zh_CN.ts	Download
+745	qgc_source_zh_CN.ts	Confirm Delete
+746	qgc_source_zh_CN.ts	This will delete all tiles INCLUDING the tile sets you have created yourself. Is this really what you want?
+747	qgc_source_zh_CN.ts	Delete %1 and all its tiles. Is this really what you want?
+748	qgc_source_zh_CN.ts	Edit
+749	qgc_source_zh_CN.ts	Vehicle Information
+750	qgc_source_zh_CN.ts	Select Tuning:
+751	qgc_source_zh_CN.ts	Clipboard Values:
+752	qgc_source_zh_CN.ts	Stop
+753	qgc_source_zh_CN.ts	Use manual tuning
+754	qgc_source_zh_CN.ts	Warning: Hardware In The Loop (HITL) simulation is enabled for this vehicle.
+755	qgc_source_zh_CN.ts	Warning Level
+756	qgc_source_zh_CN.ts	Critical Level
+757	qgc_source_zh_CN.ts	Emergency Level
+758	qgc_source_zh_CN.ts	Unable to change altitude, home position unknown.
+759	qgc_source_zh_CN.ts	Unable to start takeoff: Vehicle rejected arming.
+760	qgc_source_zh_CN.ts	Unable to start takeoff: Vehicle not changing to %1 flight mode.
+761	qgc_source_zh_CN.ts	Unable to start mission: Vehicle rejected arming.
+762	qgc_source_zh_CN.ts	Erasing previous program...
+763	qgc_source_zh_CN.ts	Flight Behavior is used to configure flight characteristics.
+764	qgc_source_zh_CN.ts	Enable responsiveness slider (if enabled, acceleration limit parameters and others are automatically set)
+765	qgc_source_zh_CN.ts	Responsiveness
+766	qgc_source_zh_CN.ts	A higher value makes the vehicle react faster. Be aware that this affects braking as well, and a combination of slow responsiveness with high maximum velocity will lead to long braking distances.
+767	qgc_source_zh_CN.ts	Warning: a high responsiveness requires a vehicle with large thrust-to-weight ratio. The vehicle might lose altitude otherwise.
+768	qgc_source_zh_CN.ts	Enable horizontal velocity slider (if enabled, individual velocity limit parameters are automatically set)
+769	qgc_source_zh_CN.ts	Horizontal velocity (m/s)
+770	qgc_source_zh_CN.ts	Limit the horizonal velocity (applies to all modes).
+771	qgc_source_zh_CN.ts	Enable vertical velocity slider (if enabled, individual velocity limit parameters are automatically set)
+772	qgc_source_zh_CN.ts	Vertical velocity (m/s)
+773	qgc_source_zh_CN.ts	Limit the vertical velocity (applies to all modes).
+774	qgc_source_zh_CN.ts	Mission Turning Radius
+775	qgc_source_zh_CN.ts	Increasing this leads to rounder turns in missions (corner cutting). Use the minimum value for accurate corner tracking.
+776	qgc_source_zh_CN.ts	Breach Action
+777	qgc_source_zh_CN.ts	Max Altitude
+778	qgc_source_zh_CN.ts	MAVLink Logging
+779	qgc_source_zh_CN.ts	Please enter an email address before uploading MAVLink log files.
+780	qgc_source_zh_CN.ts	MAVLink 2.0 Logging (PX4 Pro Only)
+781	qgc_source_zh_CN.ts	Manual Start/Stop:
+782	qgc_source_zh_CN.ts	Start Logging
+783	qgc_source_zh_CN.ts	Stop Logging
+784	qgc_source_zh_CN.ts	Enable automatic logging
+785	qgc_source_zh_CN.ts	MAVLink 2.0 Log Uploads (PX4 Pro Only)
+786	qgc_source_zh_CN.ts	Email address for Log Upload:
+787	qgc_source_zh_CN.ts	Default Description:
+788	qgc_source_zh_CN.ts	Default Upload URL
+789	qgc_source_zh_CN.ts	Video URL:
+790	qgc_source_zh_CN.ts	Wind Speed:
+791	qgc_source_zh_CN.ts	Please Select
+792	qgc_source_zh_CN.ts	Calm
+793	qgc_source_zh_CN.ts	Breeze
+794	qgc_source_zh_CN.ts	Gale
+795	qgc_source_zh_CN.ts	Storm
+796	qgc_source_zh_CN.ts	Flight Rating:
+797	qgc_source_zh_CN.ts	Crashed (Pilot Error)
+798	qgc_source_zh_CN.ts	Crashed (Software or Hardware issue)
+799	qgc_source_zh_CN.ts	Unsatisfactory
+800	qgc_source_zh_CN.ts	Good
+801	qgc_source_zh_CN.ts	Great
+802	qgc_source_zh_CN.ts	Additional Feedback:
+803	qgc_source_zh_CN.ts	Make this log publicly available
+804	qgc_source_zh_CN.ts	Enable automatic log uploads
+805	qgc_source_zh_CN.ts	Delete log file after uploading
+806	qgc_source_zh_CN.ts	Saved Log Files
+807	qgc_source_zh_CN.ts	Uploaded
+808	qgc_source_zh_CN.ts	Check All
+809	qgc_source_zh_CN.ts	Check None
+810	qgc_source_zh_CN.ts	Delete Selected
+811	qgc_source_zh_CN.ts	Delete Selected Log Files
+812	qgc_source_zh_CN.ts	Confirm deleting selected log files?
+813	qgc_source_zh_CN.ts	Upload Selected
+814	qgc_source_zh_CN.ts	Upload Selected Log Files
+815	qgc_source_zh_CN.ts	Confirm uploading selected log files?
+816	qgc_source_zh_CN.ts	Cancel Upload
+817	qgc_source_zh_CN.ts	Confirm canceling the upload process?
+818	qgc_source_zh_CN.ts	Ground Control Comm Loss Failsafe
+819	qgc_source_zh_CN.ts	Tuning Setup is used to tune the flight controllers.
+820	qgc_source_zh_CN.ts	Rate Controller
+821	qgc_source_zh_CN.ts	Attitude Controller
+822	qgc_source_zh_CN.ts	Velocity Controller
+823	qgc_source_zh_CN.ts	Position Controller
+824	qgc_source_zh_CN.ts	Roll
+825	qgc_source_zh_CN.ts	Proportional Gain (MC_ROLL_P)
+826	qgc_source_zh_CN.ts	Increase for more responsiveness, reduce if the attitude overshoots.
+827	qgc_source_zh_CN.ts	Proportional Gain (MC_PITCH_P)
+828	qgc_source_zh_CN.ts	Proportional Gain (MC_YAW_P)
+829	qgc_source_zh_CN.ts	Increase for more responsiveness, reduce if the attitude overshoots (there is only a setpoint when yaw is fixed, i.e. when centering the stick).
+830	qgc_source_zh_CN.ts	Position control mode (set this to &apos;simple&apos; during tuning):
+831	qgc_source_zh_CN.ts	Horizontal
+832	qgc_source_zh_CN.ts	Horizontal (Y direction, sidewards)
+833	qgc_source_zh_CN.ts	Proportional gain (MPC_XY_P)
+834	qgc_source_zh_CN.ts	Increase for more responsiveness, reduce if the position overshoots (there is only a setpoint when hovering, i.e. when centering the stick).
+835	qgc_source_zh_CN.ts	Vertical
+836	qgc_source_zh_CN.ts	Proportional gain (MPC_Z_P)
+837	qgc_source_zh_CN.ts	Airmode (disable during tuning) &lt;b&gt;&lt;a href=&quot;https://docs.px4.io/master/en/config_mc/pid_tuning_guide_multicopter.html#airmode-mixer-saturation&quot;&gt;?&lt;/a&gt;&lt;/b&gt;
+838	qgc_source_zh_CN.ts	Thrust curve &lt;b&gt;&lt;a href=&quot;https://docs.px4.io/master/en/config_mc/pid_tuning_guide_multicopter.html#thrust-curve&quot;&gt;?&lt;/a&gt;&lt;/b&gt;
+839	qgc_source_zh_CN.ts	Rate
+840	qgc_source_zh_CN.ts	deg/s
+841	qgc_source_zh_CN.ts	Overall Multiplier (MC_ROLLRATE_K)
+842	qgc_source_zh_CN.ts	Multiplier for P, I and D gains: increase for more responsiveness, reduce if the rates overshoot (and increasing D does not help).
+843	qgc_source_zh_CN.ts	Differential Gain (MC_ROLLRATE_D)
+844	qgc_source_zh_CN.ts	Damping: increase to reduce overshoots and oscillations, but not higher than really needed.
+845	qgc_source_zh_CN.ts	Integral Gain (MC_ROLLRATE_I)
+846	qgc_source_zh_CN.ts	Generally does not need much adjustment, reduce this when seeing slow oscillations.
+847	qgc_source_zh_CN.ts	Overall Multiplier (MC_PITCHRATE_K)
+848	qgc_source_zh_CN.ts	Differential Gain (MC_PITCHRATE_D)
+849	qgc_source_zh_CN.ts	Integral Gain (MC_PITCHRATE_I)
+850	qgc_source_zh_CN.ts	Overall Multiplier (MC_YAWRATE_K)
+851	qgc_source_zh_CN.ts	Integral Gain (MC_YAWRATE_I)
+852	qgc_source_zh_CN.ts	Proportional gain (MPC_XY_VEL_P_ACC)
+853	qgc_source_zh_CN.ts	Increase for more responsiveness, reduce if the velocity overshoots (and increasing D does not help).
+854	qgc_source_zh_CN.ts	Integral gain (MPC_XY_VEL_I_ACC)
+855	qgc_source_zh_CN.ts	Increase to reduce steady-state error (e.g. wind)
+856	qgc_source_zh_CN.ts	Differential gain (MPC_XY_VEL_D_ACC)
+857	qgc_source_zh_CN.ts	Proportional gain (MPC_Z_VEL_P_ACC)
+858	qgc_source_zh_CN.ts	Integral gain (MPC_Z_VEL_I_ACC)
+859	qgc_source_zh_CN.ts	Increase to reduce steady-state error
+860	qgc_source_zh_CN.ts	Differential gain (MPC_Z_VEL_D_ACC)
+861	qgc_source_zh_CN.ts	Time constant (FW_R_TC)
+862	qgc_source_zh_CN.ts	The latency between a roll step input and the achieved setpoint (inverse to a P gain)
+863	qgc_source_zh_CN.ts	Time Constant (FW_P_TC)
+864	qgc_source_zh_CN.ts	The latency between a pitch step input and the achieved setpoint (inverse to a P gain)
+865	qgc_source_zh_CN.ts	Porportional gain (FW_RR_P)
+866	qgc_source_zh_CN.ts	Porportional gain.
+867	qgc_source_zh_CN.ts	Differential Gain (FW_RR_D)
+868	qgc_source_zh_CN.ts	Integral Gain (FW_RR_I)
+869	qgc_source_zh_CN.ts	Feedforward Gain (FW_RR_FF)
+870	qgc_source_zh_CN.ts	Feedforward gused to compensate for aerodynamic damping.
+871	qgc_source_zh_CN.ts	Porportional Gain (FW_PR_P)
+872	qgc_source_zh_CN.ts	Porportional Gain.
+873	qgc_source_zh_CN.ts	Differential Gain (FW_PR_D)
+874	qgc_source_zh_CN.ts	Integral Gain (FW_PR_I)
+875	qgc_source_zh_CN.ts	Feedforward Gain (FW_PR_FF)
+876	qgc_source_zh_CN.ts	Porportional Gain (FW_YR_P)
+877	qgc_source_zh_CN.ts	Integral Gain (FW_YR_D)
+878	qgc_source_zh_CN.ts	Integral Gain (FW_YR_I)
+879	qgc_source_zh_CN.ts	Feedforward Gain (FW_YR_FF)
+880	qgc_source_zh_CN.ts	Roll control to yaw feedforward (FW_RLL_TO_YAW_FF)
+881	qgc_source_zh_CN.ts	Used to counteract the adverse yaw effect for fixed wings.
+882	qgc_source_zh_CN.ts	Altitude &amp; Airspeed
+883	qgc_source_zh_CN.ts	Height rate feed forward (FW_T_HRATE_FF)
+884	qgc_source_zh_CN.ts	TODO
+885	qgc_source_zh_CN.ts	Multirotor
+886	qgc_source_zh_CN.ts	Load Parameters
+887	qgc_source_zh_CN.ts	The following parameters from the loaded file differ from what is currently set on the Vehicle. Click &apos;Ok&apos; to update them on the Vehicle.
+888	qgc_source_zh_CN.ts	There are no differences between the file loaded and the current settings on the Vehicle.
+889	qgc_source_zh_CN.ts	Comp ID
+890	qgc_source_zh_CN.ts	File
+891	qgc_source_zh_CN.ts	Vehicle
+892	qgc_source_zh_CN.ts	Search
+893	qgc_source_zh_CN.ts	Select Reset to reset all parameters to their defaults. Note that this will also completely reset everything, including UAVCAN nodes, all vehicle settings, setup and calibrations.
+894	qgc_source_zh_CN.ts	Load from file for review...
+895	qgc_source_zh_CN.ts	Reboot Vehicle
+896	qgc_source_zh_CN.ts	Min:
+897	qgc_source_zh_CN.ts	Vehicle reboot required after change
+898	qgc_source_zh_CN.ts	Application restart required after change
+899	qgc_source_zh_CN.ts	Warning: Modifying values while vehicle is in flight can lead to vehicle instability and possible vehicle loss.
+900	qgc_source_zh_CN.ts	Free Space:
+901	qgc_source_zh_CN.ts	Zoom
+902	qgc_source_zh_CN.ts	Camera
+903	qgc_source_zh_CN.ts	Video Stream
+904	qgc_source_zh_CN.ts	Thermal View Mode
+905	qgc_source_zh_CN.ts	Blend Opacity
+906	qgc_source_zh_CN.ts	Photo Mode
+907	qgc_source_zh_CN.ts	Photo Interval (seconds)
+908	qgc_json_zh_CN.ts	Video Grid Lines
+909	qgc_source_zh_CN.ts	Video Screen Fit
+910	qgc_source_zh_CN.ts	Reset Camera Defaults
+911	qgc_source_zh_CN.ts	Storage
+912	qgc_source_zh_CN.ts	Off
+913	qgc_source_zh_CN.ts	Blend
+914	qgc_source_zh_CN.ts	Full
+915	qgc_source_zh_CN.ts	Picture In Picture
+916	qgc_source_zh_CN.ts	Single
+917	qgc_source_zh_CN.ts	Time Lapse
+918	qgc_source_zh_CN.ts	Reset Camera to Factory Settings
+919	qgc_source_zh_CN.ts	Confirm resetting all settings?
+920	qgc_source_zh_CN.ts	Format
+921	qgc_source_zh_CN.ts	Format Camera Storage
+922	qgc_source_zh_CN.ts	Confirm erasing all files?
+923	qgc_source_zh_CN.ts	Internal error occurred during Mission Item communication: _ackTimeOut:_expectedAck == AckNone
+924	qgc_source_zh_CN.ts	Plan Files (*.%1)
+925	qgc_source_zh_CN.ts	Dist prev WP:
+926	qgc_source_zh_CN.ts	Heading:
+927	qgc_source_zh_CN.ts	Plan View - Vehicle Disconnected
+928	qgc_source_zh_CN.ts	Plan View - Vehicle Changed
+929	qgc_source_zh_CN.ts	The vehicle associated with the plan in the Plan View is no longer available. What would you like to do with that plan?
+930	qgc_source_zh_CN.ts	The plan being worked on in the Plan View is not from the current vehicle. What would you like to do with that plan?
+931	qgc_source_zh_CN.ts	Discard Unsaved Changes
+932	qgc_source_zh_CN.ts	Discard Unsaved Changes, Load New Plan From Vehicle
+933	qgc_source_zh_CN.ts	Load New Plan From Vehicle
+934	qgc_source_zh_CN.ts	Keep Current Plan
+935	qgc_source_zh_CN.ts	Keep Current Plan, Don&apos;t Update From Vehicle
+936	qgc_source_zh_CN.ts	This Plan was created for a different firmware or vehicle type than the firmware/vehicle type of vehicle you are uploading to. This can lead to errors or incorrect behavior. It is recommended to recreate the Plan for the correct firmware/vehicle type. Click &apos;Ok&apos; to upload the Plan anyway.
+937	qgc_source_zh_CN.ts	Send To Vehicle
+938	qgc_source_zh_CN.ts	Current mission must be paused prior to uploading a new Plan
+939	qgc_source_zh_CN.ts	Land
+940	qgc_source_zh_CN.ts	Powered by %1
+941	qgc_source_zh_CN.ts	You have unsaved/unsent changes. Loading from the Vehicle will lose these changes. Are you sure you want to load from the Vehicle?
+942	qgc_source_zh_CN.ts	You have unsaved changes. You should upload to your vehicle, or save to a file.
+943	qgc_source_zh_CN.ts	VTOL TransitionDistance
+944	qgc_json_zh_CN.ts	Use MAV_CMD_CONDITION_GATE for pattern generation
+945	qgc_source_zh_CN.ts	Missions do not require takeoff item
+946	qgc_source_zh_CN.ts	Allow configuring multiple landing sequences
+947	qgc_source_zh_CN.ts	Exit Plan
+948	qgc_source_zh_CN.ts	Syncing Mission
+949	qgc_source_zh_CN.ts	Done
+950	qgc_source_zh_CN.ts	ESC Calibration
+951	qgc_source_zh_CN.ts	Calibration complete. You can disconnect your battery now if you like.
+952	qgc_source_zh_CN.ts	Source
+953	qgc_source_zh_CN.ts	Measure battery voltage using an external voltmeter and enter the value below. Click Calculate to set the new voltage multiplier.
+954	qgc_source_zh_CN.ts	In Progress
+955	qgc_source_zh_CN.ts	Checklist
+956	qgc_source_zh_CN.ts	The current user does not have the correct permissions to access serial devices. You should also remove modemmanager since it also interferes.&lt;br/&gt;&lt;br/&gt;If you are using Ubuntu, execute the following commands to fix these issues:&lt;br/&gt;&lt;pre&gt;sudo usermod -a -G dialout $USER&lt;br/&gt;sudo apt-get remove modemmanager&lt;/pre&gt;
+957	qgc_source_zh_CN.ts	New Version Available
+958	qgc_source_zh_CN.ts	Database Not Initialized
+959	qgc_source_zh_CN.ts	L
+960	qgc_source_zh_CN.ts	Vibration
+961	qgc_source_zh_CN.ts	Could not save downloaded file to %1. Error: %2
+962	qgc_source_zh_CN.ts	Open console log output file failed %1 : %2
+963	qgc_source_zh_CN.ts	Generic micro air vehicle
+964	qgc_source_zh_CN.ts	Fixed wing aircraft
+965	qgc_source_zh_CN.ts	Quadrotor
+966	qgc_source_zh_CN.ts	Coaxial helicopter
+967	qgc_source_zh_CN.ts	Normal helicopter with tail rotor.
+968	qgc_source_zh_CN.ts	Ground installation
+969	qgc_source_zh_CN.ts	Operator control unit / ground control station
+970	qgc_source_zh_CN.ts	Airship, controlled
+971	qgc_source_zh_CN.ts	Free balloon, uncontrolled
+972	qgc_source_zh_CN.ts	Rocket
+973	qgc_source_zh_CN.ts	Ground rover
+974	qgc_source_zh_CN.ts	Surface vessel, boat, ship
+975	qgc_source_zh_CN.ts	Submarine
+976	qgc_source_zh_CN.ts	Hexarotor
+977	qgc_source_zh_CN.ts	Octorotor
+978	qgc_source_zh_CN.ts	trirotor
+979	qgc_source_zh_CN.ts	Flapping wing
+980	qgc_source_zh_CN.ts	Kite
+981	qgc_source_zh_CN.ts	Onboard companion controller
+982	qgc_source_zh_CN.ts	Two-rotor VTOL using control surfaces in vertical operation in addition. Tailsitter
+983	qgc_source_zh_CN.ts	Quad-rotor VTOL using a V-shaped quad config in vertical operation. Tailsitter
+984	qgc_source_zh_CN.ts	Tiltrotor VTOL
+985	qgc_source_zh_CN.ts	VTOL Fixedrotor
+986	qgc_source_zh_CN.ts	VTOL Tailsitter
+987	qgc_source_zh_CN.ts	VTOL Tiltwing
+988	qgc_source_zh_CN.ts	VTOL reserved 5
+989	qgc_source_zh_CN.ts	Onboard gimbal
+990	qgc_source_zh_CN.ts	Onboard ADSB peripheral
+991	qgc_source_zh_CN.ts	Comp All
+992	qgc_source_zh_CN.ts	Comp %1
+993	qgc_source_zh_CN.ts	Select Polygon File
+994	qgc_source_zh_CN.ts	Remove vertex
+995	qgc_source_zh_CN.ts	Options
+996	qgc_source_zh_CN.ts	Open
+997	qgc_source_zh_CN.ts	Apply
+998	qgc_source_zh_CN.ts	Save All
+999	qgc_source_zh_CN.ts	Yes
+1000	qgc_source_zh_CN.ts	Yes to All
+1001	qgc_source_zh_CN.ts	Retry
+1002	qgc_source_zh_CN.ts	Restore to Defaults
+1003	qgc_source_zh_CN.ts	No to All
+1004	qgc_source_zh_CN.ts	?
+1005	qgc_source_zh_CN.ts	Unexpected Error
+1006	qgc_source_zh_CN.ts	Empty Reply
+1007	qgc_source_zh_CN.ts	Image is Empty
+1008	qgc_source_zh_CN.ts	Bing Tile Above Zoom Level
+1009	qgc_source_zh_CN.ts	Failed to Serialize Terrain Tile
+1010	qgc_source_zh_CN.ts	Unknown Format
+1011	qgc_source_zh_CN.ts	Invalid Reply
+1012	qgc_source_zh_CN.ts	Invalid Cache Tile
+1013	qgc_source_zh_CN.ts	Network Not Available
+1014	qgc_source_zh_CN.ts	32 bit
+1015	qgc_source_zh_CN.ts	(CalcT)
+1016	qgc_source_zh_CN.ts	Calc Above Terrain
+1017	qgc_source_zh_CN.ts	(TerrF)
+1018	qgc_source_zh_CN.ts	Guided mode not supported by Vehicle.
+1019	qgc_source_zh_CN.ts	Incorrect file type key expected:%1 actual:%2
+1020	qgc_source_zh_CN.ts	Unable to parse json file: %1 error: %2 offset: %3
+1021	qgc_source_zh_CN.ts	Root of json file is not object: %1
+1022	qgc_source_zh_CN.ts	Json file: &apos;%1&apos;. %2
+1023	qgc_source_zh_CN.ts	value for coordinate array is not array
+1024	qgc_source_zh_CN.ts	No error
+1025	qgc_source_zh_CN.ts	Device is already open
+1026	qgc_source_zh_CN.ts	Device is not open
+1027	qgc_source_zh_CN.ts	Operation timed out
+1028	qgc_source_zh_CN.ts	Error reading from device
+1029	qgc_source_zh_CN.ts	Error writing to device
+1030	qgc_source_zh_CN.ts	Device disappeared from the system
+1031	qgc_source_zh_CN.ts	Unsupported open mode
+1032	qgc_source_zh_CN.ts	Closing device failed
+1033	qgc_source_zh_CN.ts	Failed to start async read
+1034	qgc_source_zh_CN.ts	Failed to stop async read
+1035	qgc_source_zh_CN.ts	Timeout while waiting for ready read
+1036	qgc_source_zh_CN.ts	Timeout while waiting for bytes written
+1037	qgc_source_zh_CN.ts	Invalid data or size
+1038	qgc_source_zh_CN.ts	Failed to write data
+1039	qgc_source_zh_CN.ts	Failed to flush
+1040	qgc_source_zh_CN.ts	Failed to set DTR
+1041	qgc_source_zh_CN.ts	Failed to set RTS
+1042	qgc_source_zh_CN.ts	Failed to set parameters
+1043	qgc_source_zh_CN.ts	Invalid baud rate value
+1044	qgc_source_zh_CN.ts	Custom baud rate direction is unsupported
+1045	qgc_source_zh_CN.ts	Invalid Baud Rate
+1046	qgc_source_zh_CN.ts	Failed to set baud rate
+1047	qgc_source_zh_CN.ts	Failed to set data bits
+1048	qgc_source_zh_CN.ts	Failed to set parity
+1049	qgc_source_zh_CN.ts	Failed to set StopBits
+1050	qgc_source_zh_CN.ts	Failed to set Flow Control
+1051	qgc_source_zh_CN.ts	Failed to set Break Enabled
+1052	qgc_source_zh_CN.ts	Channel Monitor
+1053	qgc_source_zh_CN.ts	RC RSSI Status
+1054	qgc_source_zh_CN.ts	RC To Param
+1055	qgc_source_zh_CN.ts	Select the specific receiver type below:
+1056	qgc_source_zh_CN.ts	CRSF Bind
+1057	qgc_source_zh_CN.ts	Click Ok to place your CRSF receiver in the bind mode.
+1058	qgc_source_zh_CN.ts	Center your sticks and move throttle all the way down, then press Ok to copy trims. After pressing Ok, reset the trims on your radio back to zero.
+1059	qgc_source_zh_CN.ts	Ready to calibrate.
+1060	qgc_source_zh_CN.ts	Zero Trims
+1061	qgc_source_zh_CN.ts	Additional Radio setup:
+1062	qgc_source_zh_CN.ts	ARM STATUS
+1063	qgc_source_zh_CN.ts	RID COMMS
+1064	qgc_source_zh_CN.ts	NOT CONNECTED
+1065	qgc_source_zh_CN.ts	GCS GPS
+1066	qgc_source_zh_CN.ts	BASIC ID
+1067	qgc_source_zh_CN.ts	OPERATOR ID
+1068	qgc_source_zh_CN.ts	EMERGENCY HAS BEEN DECLARED, Press and Hold for 3 seconds to cancel
+1069	qgc_source_zh_CN.ts	Press and Hold below button to declare emergency
+1070	qgc_source_zh_CN.ts	Clear Emergency
+1071	qgc_source_zh_CN.ts	EMERGENCY
+1072	qgc_source_zh_CN.ts	Arm Status Error
+1073	qgc_source_zh_CN.ts	Self ID
+1074	qgc_source_zh_CN.ts	If an emergency is declared, Emergency Text will be broadcast even if Broadcast setting is not enabled.
+1075	qgc_source_zh_CN.ts	Broadcast
+1076	qgc_source_zh_CN.ts	Broadcast Message
+1077	qgc_source_zh_CN.ts	Remote ID
+1078	qgc_json_zh_CN.ts	Basic ID
+1079	qgc_source_zh_CN.ts	If Basic ID is already set on the RID device, this will be registered as Basic ID 2
+1080	qgc_source_zh_CN.ts	GroundStation Location
+1081	qgc_source_zh_CN.ts	EU Vehicle Info
+1082	qgc_source_zh_CN.ts	Provide Information
+1083	qgc_source_zh_CN.ts	NMEA External GPS Device
+1084	qgc_json_zh_CN.ts	NMEA GPS Baudrate
+1085	qgc_json_zh_CN.ts	Operator ID
+1086	qgc_source_zh_CN.ts	Broadcast%1
+1087	qgc_source_zh_CN.ts	(%1)
+1088	qgc_source_zh_CN.ts	Invalid Operator ID
+1089	qgc_source_zh_CN.ts	Rover Initial Checks
+1090	qgc_source_zh_CN.ts	File not found: %1
+1091	qgc_source_zh_CN.ts	PRJ file open failed: %1
+1092	qgc_source_zh_CN.ts	UTM projection is not in supported format. Must be PROJCS[&quot;WGS_1984_UTM_Zone_##N/S
+1093	qgc_source_zh_CN.ts	Only WGS84 or UTM projections are supported.
+1094	qgc_source_zh_CN.ts	SHPOpen failed.
+1095	qgc_source_zh_CN.ts	More than one entity found.
+1096	qgc_source_zh_CN.ts	No supported types found.
+1097	qgc_source_zh_CN.ts	File does not contain a polygon.
+1098	qgc_source_zh_CN.ts	Failed to read polygon object.
+1099	qgc_source_zh_CN.ts	Only single part polygons are supported.
+1100	qgc_source_zh_CN.ts	File does not contain a polyline.
+1101	qgc_source_zh_CN.ts	Failed to read polyline object.
+1102	qgc_source_zh_CN.ts	Only single part polylines are supported.
+1103	qgc_source_zh_CN.ts	SHP file load failed. %1
+1104	qgc_source_zh_CN.ts	RC Loss Failsafe Trigger
+1105	qgc_source_zh_CN.ts	Reset failed
+1106	qgc_source_zh_CN.ts	Compass 0
+1107	qgc_source_zh_CN.ts	For Gyroscope calibration you will need to place your vehicle on a surface and leave it still.
+1108	qgc_source_zh_CN.ts	For Accelerometer calibration you will need to place your vehicle on all six sides on a perfectly level surface and hold it still in each orientation for a few seconds.
+1109	qgc_source_zh_CN.ts	To level the horizon you need to place the vehicle in its level flight position and leave still.
+1110	qgc_source_zh_CN.ts	Autopilot Orientation
+1111	qgc_source_zh_CN.ts	ROTATION_NONE indicates component points in direction of flight.
+1112	qgc_source_zh_CN.ts	Click Ok to start calibration.
+1113	qgc_source_zh_CN.ts	Reboot the vehicle prior to flight.
+1114	qgc_source_zh_CN.ts	Adjust orientations as needed. ROTATION_NONE indicates component points in direction of flight.
+1115	qgc_source_zh_CN.ts	Mag %1 Orientation
+1116	qgc_source_zh_CN.ts	Compass
+1117	qgc_source_zh_CN.ts	Set Orientations
+1118	qgc_source_zh_CN.ts	Serial Link Settings
+1119	qgc_source_zh_CN.ts	Link %1: (Port: %2) %3
+1120	qgc_source_zh_CN.ts	Baud rate name not in combo box
+1121	qgc_source_zh_CN.ts	None Available
+1122	qgc_source_zh_CN.ts	Baud Rate
+1123	qgc_source_zh_CN.ts	Advanced Settings
+1124	qgc_source_zh_CN.ts	Parity
+1125	qgc_source_zh_CN.ts	None
+1126	qgc_source_zh_CN.ts	Stop Bits
+1127	qgc_source_zh_CN.ts	Not connecting to a bootloader
+1128	qgc_source_zh_CN.ts	Could not open port: %1
+1129	qgc_source_zh_CN.ts	Data to Send is Empty
+1130	qgc_source_zh_CN.ts	Port is not Connected
+1131	qgc_source_zh_CN.ts	Port is not Writable
+1132	qgc_source_zh_CN.ts	Fly View
+1133	qgc_source_zh_CN.ts	Plan View
+1134	qgc_source_zh_CN.ts	Video
+1135	qgc_source_zh_CN.ts	ADSB Server
+1136	qgc_source_zh_CN.ts	Maps
+1137	qgc_source_zh_CN.ts	PX4 Log Transfer
+1138	qgc_source_zh_CN.ts	Console
+1139	qgc_source_zh_CN.ts	Help
+1140	qgc_source_zh_CN.ts	Debug
+1141	qgc_source_zh_CN.ts	Palette Test
+1142	qgc_source_zh_CN.ts	armed
+1143	qgc_source_zh_CN.ts	Advanced
+1144	qgc_source_zh_CN.ts	Joystick
+1145	qgc_source_zh_CN.ts	Parameters
+1146	qgc_source_zh_CN.ts	KML Files (*.%1)
+1147	qgc_source_zh_CN.ts	KML/SHP Files (*.%1 *.%2)
+1148	qgc_source_zh_CN.ts	Move &apos;%1&apos; %2 to the %3 location. %4
+1149	qgc_source_zh_CN.ts	Altitude
+1150	qgc_source_zh_CN.ts	desired
+1151	qgc_source_zh_CN.ts	Ensure clear of obstacles and into the wind.
+1152	qgc_source_zh_CN.ts	Flight Speed
+1153	qgc_source_zh_CN.ts	VTOL Land
+1154	qgc_source_zh_CN.ts	Time lapse capture not supported by this camera
+1155	qgc_source_zh_CN.ts	ALERT
+1156	qgc_source_zh_CN.ts	Warning
+1157	qgc_source_zh_CN.ts	Notice
+1158	qgc_source_zh_CN.ts	Info
+1159	qgc_source_zh_CN.ts	...
+1160	qgc_source_zh_CN.ts	Normal
+1161	qgc_source_zh_CN.ts	Radio Settings
+1162	qgc_source_zh_CN.ts	Data Rate
+1163	qgc_source_zh_CN.ts	Syslink
+1164	qgc_source_zh_CN.ts	Link %1: (Host: %2 Port: %3) %4
+1165	qgc_source_zh_CN.ts	Connection Failed: %1
+1166	qgc_source_zh_CN.ts	Launch
+1167	qgc_source_zh_CN.ts	Port
+1168	qgc_source_zh_CN.ts	Telemetry RSSI Status
+1169	qgc_source_zh_CN.ts	Remote RSSI:
+1170	qgc_source_zh_CN.ts	Ground Station
+1171	qgc_source_zh_CN.ts	Emit heartbeat
+1172	qgc_source_zh_CN.ts	MAVLink System ID
+1173	qgc_source_zh_CN.ts	MAVLink 2 Signing
+1174	qgc_source_zh_CN.ts	Signing keys should only be sent to the vehicle over secure links.
+1175	qgc_source_zh_CN.ts	Key
+1176	qgc_source_zh_CN.ts	Send to Vehicle
+1177	qgc_source_zh_CN.ts	Signing key has changed. Don&apos;t forget to send to Vehicle(s) if needed.
+1178	qgc_source_zh_CN.ts	MAVLink Forwarding
+1179	qgc_source_zh_CN.ts	Enable
+1180	qgc_json_zh_CN.ts	Host name
+1181	qgc_source_zh_CN.ts	Save log after each flight
+1182	qgc_source_zh_CN.ts	Save logs even if vehicle was not armed
+1183	qgc_source_zh_CN.ts	Save CSV log of telemetry data
+1184	qgc_source_zh_CN.ts	Stream Rates (ArduPilot Only)
+1185	qgc_source_zh_CN.ts	Controlled By vehicle
+1186	qgc_source_zh_CN.ts	Raw Sensors
+1187	qgc_json_zh_CN.ts	Extended Status
+1188	qgc_source_zh_CN.ts	RC Channels
+1189	qgc_source_zh_CN.ts	Position
+1190	qgc_source_zh_CN.ts	Extra 1
+1191	qgc_source_zh_CN.ts	Extra 2
+1192	qgc_source_zh_CN.ts	Extra 3
+1193	qgc_source_zh_CN.ts	Link Status (Current Vehicle))
+1194	qgc_source_zh_CN.ts	Total messages sent (computed)
+1195	qgc_source_zh_CN.ts	Total messages received
+1196	qgc_source_zh_CN.ts	Total message loss
+1197	qgc_source_zh_CN.ts	Loss rate:
+1198	qgc_source_zh_CN.ts	Signing:
+1199	qgc_source_zh_CN.ts	Terrain Load Progress
+1200	qgc_source_zh_CN.ts	TransectStyleComplexItem version %2 not supported
+1201	qgc_source_zh_CN.ts	WARNING: Photo interval is below minimum interval (%1 secs) supported by camera.
+1202	qgc_source_zh_CN.ts	Trigger Dist
+1203	qgc_source_zh_CN.ts	Spacing
+1204	qgc_source_zh_CN.ts	Rotate Entry Point
+1205	qgc_source_zh_CN.ts	Statistics
+1206	qgc_source_zh_CN.ts	Presets
+1207	qgc_source_zh_CN.ts	Apply Preset
+1208	qgc_source_zh_CN.ts	Delete Preset
+1209	qgc_source_zh_CN.ts	Are you sure you want to delete &apos;%1&apos; preset?
+1210	qgc_source_zh_CN.ts	Save Settings As New Preset
+1211	qgc_source_zh_CN.ts	Save Preset
+1212	qgc_source_zh_CN.ts	Save the current settings as a named preset.
+1213	qgc_source_zh_CN.ts	Preset Name
+1214	qgc_source_zh_CN.ts	Enter preset name
+1215	qgc_source_zh_CN.ts	Preset name cannot be blank.
+1216	qgc_source_zh_CN.ts	Preset name cannot include the &quot;/&quot; character.
+1217	qgc_source_zh_CN.ts	Survey Area
+1218	qgc_source_zh_CN.ts	Max Climb Rate
+1219	qgc_source_zh_CN.ts	Max Descent Rate
+1220	qgc_source_zh_CN.ts	UDP Link Settings
+1221	qgc_source_zh_CN.ts	Failed to bind UDP socket to port
+1222	qgc_source_zh_CN.ts	Could Not Send Data - Link is Disconnected!
+1223	qgc_source_zh_CN.ts	Could Not Read Data - Link is Disconnected!
+1224	qgc_source_zh_CN.ts	Could Not Read Data - No Data Available!
+1225	qgc_source_zh_CN.ts	Zeroconf Register Error: %1
+1226	qgc_source_zh_CN.ts	Error Registering Zeroconf: %1
+1227	qgc_source_zh_CN.ts	Invalid sockfd
+1228	qgc_source_zh_CN.ts	DNSServiceProcessResult Error: %1
+1229	qgc_source_zh_CN.ts	UTM Service Editor
+1230	qgc_source_zh_CN.ts	Logout
+1231	qgc_source_zh_CN.ts	User ID
+1232	qgc_source_zh_CN.ts	Login
+1233	qgc_source_zh_CN.ts	Forgot Your Password?
+1234	qgc_source_zh_CN.ts	New User? Register Now
+1235	qgc_source_zh_CN.ts	Insert Geofence
+1236	qgc_source_zh_CN.ts	Min Altitude
+1237	qgc_source_zh_CN.ts	Date &amp; Time
+1238	qgc_json_zh_CN.ts	Date
+1239	qgc_json_zh_CN.ts	Time
+1240	qgc_source_zh_CN.ts	Start Time
+1241	qgc_source_zh_CN.ts	End Time
+1242	qgc_source_zh_CN.ts	Mission Altitude
+1243	qgc_source_zh_CN.ts	Register Flight Plan
+1244	qgc_source_zh_CN.ts	Remove Flight Plan
+1245	qgc_source_zh_CN.ts	Option
+1246	qgc_source_zh_CN.ts	Click on the map to add vertices. Click &apos;Done Fencing&apos; when finished.
+1247	qgc_source_zh_CN.ts	Edit position...
+1248	qgc_source_zh_CN.ts	Edit Center Position
+1249	qgc_source_zh_CN.ts	Edit Vertex Position
+1250	qgc_source_zh_CN.ts	Automatic
+1251	qgc_source_zh_CN.ts	Done fencing
+1252	qgc_source_zh_CN.ts	Mannual
+1253	qgc_source_zh_CN.ts	Note: For best perfomance, please disable AutoConnect to UDP devices on the General page.
+1254	qgc_source_zh_CN.ts	Server Addresses (optional)
+1255	qgc_source_zh_CN.ts	Remove
+1256	qgc_source_zh_CN.ts	Add Server
+1257	qgc_source_zh_CN.ts	Measurement Units
+1258	qgc_source_zh_CN.ts	Meters
+1259	qgc_source_zh_CN.ts	Horizontal Distance
+1260	qgc_source_zh_CN.ts	Vertical Distance
+1261	qgc_source_zh_CN.ts	SquareFeet
+1262	qgc_source_zh_CN.ts	SquareMeters
+1263	qgc_source_zh_CN.ts	SquareKilometers
+1264	qgc_source_zh_CN.ts	Hectares
+1265	qgc_source_zh_CN.ts	Acres
+1266	qgc_source_zh_CN.ts	SquareMiles
+1267	qgc_source_zh_CN.ts	Area
+1268	qgc_source_zh_CN.ts	Knots
+1269	qgc_source_zh_CN.ts	Celsius
+1270	qgc_source_zh_CN.ts	Fahrenheit
+1271	qgc_source_zh_CN.ts	Grams
+1272	qgc_source_zh_CN.ts	Kilograms
+1273	qgc_source_zh_CN.ts	Ounces
+1274	qgc_source_zh_CN.ts	Pounds
+1275	qgc_source_zh_CN.ts	Weight
+1276	qgc_source_zh_CN.ts	VTOL Initial Checks
+1277	qgc_source_zh_CN.ts	* Ensure landing distance is enough to complete transition.
+1278	qgc_source_zh_CN.ts	Click in map to set landing point.
+1279	qgc_source_zh_CN.ts	battery %1 level is critical
+1280	qgc_source_zh_CN.ts	battery %1 level emergency
+1281	qgc_source_zh_CN.ts	battery %1 failed
+1282	qgc_source_zh_CN.ts	battery %1 unhealthy
+1283	qgc_source_zh_CN.ts	warning
+1284	qgc_source_zh_CN.ts	Set Home failed, terrain data not available for selected coordinate
+1285	qgc_source_zh_CN.ts	minimum altitude
+1286	qgc_source_zh_CN.ts	maximum altitude
+1287	qgc_source_zh_CN.ts	boundary
+1288	qgc_source_zh_CN.ts	fence breached
+1289	qgc_source_zh_CN.ts	Waiting for previous operator control request
+1290	qgc_source_zh_CN.ts	No response to operator control request
+1291	qgc_source_zh_CN.ts	Vehicle %1
+1292	qgc_source_zh_CN.ts	Vehicle reboot failed.
+1293	qgc_source_zh_CN.ts	%1 %2 flight mode
+1294	qgc_source_zh_CN.ts	Unable to send command: %1.
+1295	qgc_source_zh_CN.ts	Internal error - MAV_COMP_ID_ALL not supported
+1296	qgc_source_zh_CN.ts	Waiting on previous response to same command.
+1297	qgc_source_zh_CN.ts	Vehicle did not respond to command: %1
+1298	qgc_source_zh_CN.ts	Fixed Wing
+1299	qgc_source_zh_CN.ts	Rover-Boat
+1300	qgc_source_zh_CN.ts	Sub
+1301	qgc_source_zh_CN.ts	Multi-Rotor
+1302	qgc_source_zh_CN.ts	VTOL
+1303	qgc_source_zh_CN.ts	%1Communication regained on %2 link
+1304	qgc_source_zh_CN.ts	primary
+1305	qgc_source_zh_CN.ts	secondary
+1306	qgc_source_zh_CN.ts	%1Communication regained
+1307	qgc_source_zh_CN.ts	%1Switching communication to new primary link
+1308	qgc_source_zh_CN.ts	%1Communication lost on %2 link.
+1309	qgc_source_zh_CN.ts	%1Switching communication to secondary link.
+1310	qgc_source_zh_CN.ts	%1Communication lost
+1311	qgc_source_zh_CN.ts	Comm Lost
+1312	qgc_source_zh_CN.ts	Hold Still
+1313	qgc_source_zh_CN.ts	X (%1)
+1314	qgc_source_zh_CN.ts	Y (%1)
+1315	qgc_source_zh_CN.ts	Z (%1)
+1316	qgc_source_zh_CN.ts	Accel 1: %1
+1317	qgc_source_zh_CN.ts	Accel 2: %1
+1318	qgc_source_zh_CN.ts	Accel 3: %1
+1319	qgc_source_zh_CN.ts	Clip count
+1320	qgc_source_zh_CN.ts	Not Available
+1321	qgc_source_zh_CN.ts	Invalid video format defined.
+1322	qgc_source_zh_CN.ts	Video Stream Disabled
+1323	qgc_source_zh_CN.ts	RTSP Video Stream
+1324	qgc_source_zh_CN.ts	UDP h.264 Video Stream
+1325	qgc_source_zh_CN.ts	UDP h.265 Video Stream
+1326	qgc_source_zh_CN.ts	TCP-MPEG2 Video Stream
+1327	qgc_source_zh_CN.ts	MPEG-TS Video Stream
+1328	qgc_source_zh_CN.ts	3DR Solo (requires restart)
+1329	qgc_source_zh_CN.ts	Parrot Discovery
+1330	qgc_source_zh_CN.ts	Yuneec Mantis G
+1331	qgc_source_zh_CN.ts	Herelink AirUnit
+1332	qgc_source_zh_CN.ts	Herelink Hotspot
+1333	qgc_source_zh_CN.ts	Video Source
+1334	qgc_source_zh_CN.ts	Mavlink camera stream is automatically configured
+1335	qgc_source_zh_CN.ts	Connection
+1336	qgc_source_zh_CN.ts	RTSP URL
+1337	qgc_source_zh_CN.ts	TCP URL
+1338	qgc_source_zh_CN.ts	UDP URL
+1339	qgc_source_zh_CN.ts	Aspect Ratio
+1340	qgc_source_zh_CN.ts	Stop recording when disarmed
+1341	qgc_source_zh_CN.ts	Low Latency Mode
+1342	qgc_source_zh_CN.ts	Video decode priority
+1343	qgc_source_zh_CN.ts	Local Video Storage
+1344	qgc_source_zh_CN.ts	Record File Format
+1345	qgc_source_zh_CN.ts	Auto-Delete Saved Recordings
+1346	qgc_source_zh_CN.ts	Max Storage Usage
+1347	qgc_source_zh_CN.ts	Downloading Imageries:
+1348	qgc_source_zh_CN.ts	Progress
+1349	qgc_source_zh_CN.ts	T
+1350	qgc_source_zh_CN.ts	W
+1351	qgc_source_zh_CN.ts	null
+1352	qgc_json_zh_CN.ts	Gimbal Roll
+1353	qgc_json_zh_CN.ts	Gimbal Pitch
+1354	qgc_json_zh_CN.ts	Gimbal Yaw
+1355	qgc_json_zh_CN.ts	Azimuth
+1356	qgc_json_zh_CN.ts	gimbal device Id
+1357	qgc_json_zh_CN.ts	Minimum zoom level for downloads.
+1358	qgc_json_zh_CN.ts	Maximum zoom level for downloads.
+1359	qgc_json_zh_CN.ts	Maximum number of tiles for download.
+1360	qgc_json_zh_CN.ts	Minimum altitude for guided actions altitude slider.
+1361	qgc_json_zh_CN.ts	Maximum altitude for guided actions altitude slider.
+1362	qgc_json_zh_CN.ts	Show/Hide Log Replay status bar
+1363	qgc_json_zh_CN.ts	Keep map centered on vehicle
+1364	qgc_json_zh_CN.ts	Show controls for camera triggering using MAV_CMD_DO_DIGICAM_CONTROL.
+1365	qgc_json_zh_CN.ts	Show obstacle distance overlay on map and video.
+1366	qgc_json_zh_CN.ts	Maximum distance allowed for Go To Location.
+1367	qgc_json_zh_CN.ts	Loiter radius for orbiting the Go To Location during forward flight. This only applies if the firmware supports a radius in MAV_CMD_DO_REPOSITION commands.
+1368	qgc_json_zh_CN.ts	Require slide confirmation for Go To Location when the vehicle is already in Guided mode.
+1369	qgc_json_zh_CN.ts	Send updated GCS&apos; home position to autopilot in case of change of the home position
+1370	qgc_json_zh_CN.ts	Qml file for instrument panel
+1371	qgc_json_zh_CN.ts	Integrated Compass &amp; Attitude,Horizontal Compass &amp; Attitude,Large Vertical
+1372	qgc_json_zh_CN.ts	When requesting vehicle control, allow other GCS to override control automatically, or require this GCS to accept the request first.
+1373	qgc_json_zh_CN.ts	Timeout in seconds before a request to a GCS to allow takeover is assumed to be rejected. This is used to display the timeout graphically on requestor and GCS in control.
+1374	qgc_json_zh_CN.ts	Offline editing firmware class
+1375	qgc_json_zh_CN.ts	ArduPilot,PX4 Pro,Mavlink Generic
+1376	qgc_json_zh_CN.ts	Fixed Wing,Multi-Rotor,VTOL,Rover,Sub,Mavlink Generic
+1377	qgc_json_zh_CN.ts	This value defines the default speed for calculating mission statistics for vehicles which do not support hover or VTOL vehicles in fixed wing mode. It does not modify the flight speed for a specific flight plan.
+1378	qgc_json_zh_CN.ts	Offline editing hover speed
+1379	qgc_json_zh_CN.ts	This value defines the default speed for calculating mission statistics for multi-rotor vehicles or VTOL vehicle in multi-rotor mode. It does not modify the flight speed for a specific flight plan.
+1380	qgc_json_zh_CN.ts	Offline editing ascent speed
+1381	qgc_json_zh_CN.ts	This value defines the ascent speed for multi-rotor vehicles for use in calculating mission duration.
+1382	qgc_json_zh_CN.ts	Offline editing descent speed
+1383	qgc_json_zh_CN.ts	This value defines the cruising speed for multi-rotor vehicles for use in calculating mission duration.
+1384	qgc_json_zh_CN.ts	Announce battery remaining percent
+1385	qgc_json_zh_CN.ts	Announce the remaining battery percent when it falls below the specified percentage.
+1386	qgc_json_zh_CN.ts	Default value for altitude
+1387	qgc_json_zh_CN.ts	This value specifies the default altitude for new items added to a mission.
+1388	qgc_json_zh_CN.ts	Mute audio output
+1389	qgc_json_zh_CN.ts	If this option is enabled all audio output will be muted.
+1390	qgc_json_zh_CN.ts	Show virtual joystick
+1391	qgc_json_zh_CN.ts	If this option is enabled the virtual joystick will be shown on the Fly view.
+1392	qgc_json_zh_CN.ts	If enabled the throttle stick will snap back to center when released.
+1393	qgc_json_zh_CN.ts	Left Handed Mode
+1394	qgc_json_zh_CN.ts	If this option is enabled the virtual joystick layout will be reversed
+1395	qgc_json_zh_CN.ts	Video streaming debug
+1396	qgc_json_zh_CN.ts	Sets the environment variable GST_DEBUG for all pipeline elements on boot.
+1397	qgc_json_zh_CN.ts	Disabled,Error,Warning,FixMe,Info,Debug,Log,Trace
+1398	qgc_json_zh_CN.ts	If this option is enabled the preflight checklist will be used.
+1399	qgc_json_zh_CN.ts	Preflight checklist must pass before arming
+1400	qgc_json_zh_CN.ts	Enable Multi-Vehicle Panel when multiple vehicles are connected.
+1401	qgc_json_zh_CN.ts	Application font size
+1402	qgc_json_zh_CN.ts	Application color scheme
+1403	qgc_json_zh_CN.ts	Indoor,Outdoor
+1404	qgc_json_zh_CN.ts	Save to SD card
+1405	qgc_json_zh_CN.ts	Application data is saved to the sd card
+1406	qgc_json_zh_CN.ts	Your personal access token for Mapbox maps
+1407	qgc_json_zh_CN.ts	Account name for Mapbox maps
+1408	qgc_json_zh_CN.ts	Your personal account name for Mapbox maps
+1409	qgc_json_zh_CN.ts	Map style ID
+1410	qgc_json_zh_CN.ts	Map design style ID for Mapbox maps
+1411	qgc_json_zh_CN.ts	Access token to Esri maps
+1412	qgc_json_zh_CN.ts	Your personal access token for Esri maps
+1413	qgc_json_zh_CN.ts	URL for X Y Z map with {x} {y} {z} or {zoom} substitutions. Eg: https://basemaps.linz.govt.nz/v1/tiles/aerial/EPSG:3857/{z}/{x}/{y}.png?api=d01ev80nqcjxddfvc6amyvkk1ka
+1414	qgc_json_zh_CN.ts	VWorld Token
+1415	qgc_json_zh_CN.ts	Your personal access token for VWorld maps
+1416	qgc_json_zh_CN.ts	Stream GCS&apos; coordinates to Autopilot
+1417	qgc_json_zh_CN.ts	Never,Always,When in Follow Me Flight Mode
+1418	qgc_json_zh_CN.ts	Disable all data persistence
+1419	qgc_json_zh_CN.ts	If this option is set, nothing will be saved to disk.
+1420	qgc_json_zh_CN.ts	Comma separated list of first run prompt ids which have already been shown.
+1421	qgc_json_zh_CN.ts	AirLink User Name
+1422	qgc_json_zh_CN.ts	AirLink Password
+1423	qgc_json_zh_CN.ts	Name of JSON custom actions file for Fly View
+1424	qgc_json_zh_CN.ts	Name of JSON custom actions file for Joysticks
+1425	qgc_json_zh_CN.ts	Default firmware type for flashing
+1426	qgc_json_zh_CN.ts	ChibiOS,NuttX
+1427	qgc_json_zh_CN.ts	Location in file system of user-selected brand image (indoor)
+1428	qgc_json_zh_CN.ts	Location in file system of user-selected brand image (outdoor)
+1429	qgc_json_zh_CN.ts	Comma separated list of hidden flight modes
+1430	qgc_json_zh_CN.ts	Comma separated list of hidden flight modes for MultiRotor
+1431	qgc_json_zh_CN.ts	Comma separated list of hidden flight modes for FixedWing
+1432	qgc_json_zh_CN.ts	Comma separated list of hidden flight modes for VTOL
+1433	qgc_json_zh_CN.ts	Comma separated list of hidden flight modes for RoverBoat
+1434	qgc_json_zh_CN.ts	Comma separated list of hidden flight modes for Sub
+1435	qgc_json_zh_CN.ts	Comma separated list of hidden flight modes for Airship
+1436	qgc_json_zh_CN.ts	Survey in accuracy (U-blox only)
+1437	qgc_json_zh_CN.ts	Min observation time
+1438	qgc_json_zh_CN.ts	Defines the minimum amount of observation time for the position calculation.
+1439	qgc_json_zh_CN.ts	Use specified base position
+1440	qgc_json_zh_CN.ts	Specify the values for the RTK base position without having to do a survey in.
+1441	qgc_json_zh_CN.ts	Base Position Latitude
+1442	qgc_json_zh_CN.ts	Defines the latitude of the fixed RTK base position.
+1443	qgc_json_zh_CN.ts	Base Position Longitude
+1444	qgc_json_zh_CN.ts	Defines the longitude of the fixed RTK base position.
+1445	qgc_json_zh_CN.ts	Base Position Alt (WGS84)
+1446	qgc_json_zh_CN.ts	Defines the altitude of the fixed RTK base position.
+1447	qgc_json_zh_CN.ts	Base Position Accuracy
+1448	qgc_json_zh_CN.ts	Defines the accuracy of the fixed RTK base position.
+1449	qgc_json_zh_CN.ts	Controlled By Vehicle,0 hz,1 hz,2 hz,3 hz,4 hz,5 hz,6 hz,7 hz,8 hz,9 hz,10 hz,50 hz,100 hz
+1450	qgc_json_zh_CN.ts	Currently selected map type for flight maps
+1451	qgc_json_zh_CN.ts	Currently selected elevation map provider
+1452	qgc_json_zh_CN.ts	Automatically open a connection over UDP
+1453	qgc_json_zh_CN.ts	If this option is enabled GroundControl will automatically connect to a vehicle which is detected on a UDP communication link.
+1454	qgc_json_zh_CN.ts	Automatically connect to a Pixhawk board
+1455	qgc_json_zh_CN.ts	If this option is enabled GroundControl will automatically connect to a Pixhawk board which is connected via USB.
+1456	qgc_json_zh_CN.ts	Automatically connect to a SiK Radio
+1457	qgc_json_zh_CN.ts	If this option is enabled GroundControl will automatically connect to a vehicle which is detected on a SiK Radio communication link.
+1458	qgc_json_zh_CN.ts	Automatically connect to an RTK GPS
+1459	qgc_json_zh_CN.ts	If this option is enabled GroundControl will automatically connect to an RTK GPS which is connected via USB.
+1460	qgc_json_zh_CN.ts	Automatically connect to a LibrePilot
+1461	qgc_json_zh_CN.ts	If this option is enabled GroundControl will automatically connect to a LibrePilot board which is connected via USB.
+1462	qgc_json_zh_CN.ts	NMEA GPS device for GCS position
+1463	qgc_json_zh_CN.ts	Automatically open a connection with Zero-Conf
+1464	qgc_json_zh_CN.ts	If this option is enabled GroundControl will automatically connect to a vehicle which is detected over Zero-Conf.
+1465	qgc_json_zh_CN.ts	UDP port for autoconnect
+1466	qgc_json_zh_CN.ts	UDP target host IP for autoconnect
+1467	qgc_json_zh_CN.ts	UDP target host port for autoconnect
+1468	qgc_json_zh_CN.ts	Udp port to receive NMEA streams
+1469	qgc_json_zh_CN.ts	Enable the 3D viewer
+1470	qgc_json_zh_CN.ts	Path to the OSM file for the 3D viewer.
+1471	qgc_json_zh_CN.ts	Average Height for each level of the buildings
+1472	qgc_json_zh_CN.ts	Altitude bias for vehicles in the 3D View
+1473	qgc_json_zh_CN.ts	Max disk cache
+1474	qgc_json_zh_CN.ts	Max memory cache
+1475	qgc_json_zh_CN.ts	Select values to display in indicator
+1476	qgc_json_zh_CN.ts	Percentage,Voltage,Percentage and Voltage
+1477	qgc_json_zh_CN.ts	Battery level threshold 1
+1478	qgc_json_zh_CN.ts	Battery level threshold 2
+1479	qgc_json_zh_CN.ts	Save telemetry Log after each flight
+1480	qgc_json_zh_CN.ts	If this option is enabled a telemetry will be saved after each flight completes.
+1481	qgc_json_zh_CN.ts	Save telemetry log even if vehicle was not armed
+1482	qgc_json_zh_CN.ts	If this option is enabled a telemtry log will be saved even if vehicle was never armed.
+1483	qgc_json_zh_CN.ts	Request start of MAVLink telemetry streams (ArduPilot only)
+1484	qgc_json_zh_CN.ts	If this option is enabled, all Facts will be written to a CSV file with a 1 Hertz frequency.
+1485	qgc_json_zh_CN.ts	Enable mavlink forwarding
+1486	qgc_json_zh_CN.ts	Host name to forward mavlink to. i.e: localhost:14445
+1487	qgc_json_zh_CN.ts	Ardupilot Support Host name
+1488	qgc_json_zh_CN.ts	Ardupilot Support server to forward mavlink to. i.e: support.ardupilot.org:xxxx
+1489	qgc_json_zh_CN.ts	MAVLink 2.0 signing key
+1490	qgc_json_zh_CN.ts	Send GCS Heartbeat
+1491	qgc_json_zh_CN.ts	GCS MAVLink System ID
+1492	qgc_json_zh_CN.ts	Video source
+1493	qgc_json_zh_CN.ts	Source for video. UDP, TCP, RTSP and UVC Cameras may be supported depending on Vehicle and ground station version.
+1494	qgc_json_zh_CN.ts	Video UDP Url
+1495	qgc_json_zh_CN.ts	UDP url address and port to bind to for video stream. Example: 0.0.0.0:5600
+1496	qgc_json_zh_CN.ts	Video RTSP Url
+1497	qgc_json_zh_CN.ts	RTSP url address and port to bind to for video stream. Example: rtsp://192.168.42.1:554/live
+1498	qgc_json_zh_CN.ts	Video TCP Url
+1499	qgc_json_zh_CN.ts	TCP url address and port to bind to for video stream. Example: 192.168.143.200:3001
+1500	qgc_json_zh_CN.ts	Video save directory
+1501	qgc_json_zh_CN.ts	Directory to save videos to.
+1502	qgc_json_zh_CN.ts	Video Aspect Ratio
+1503	qgc_json_zh_CN.ts	Video Aspect Ratio (width / height). Use 0.0 to ignore it.
+1504	qgc_json_zh_CN.ts	Displays a grid overlaid over the video view.
+1505	qgc_json_zh_CN.ts	Fit Width,Fit Height,Fill,No Crop
+1506	qgc_json_zh_CN.ts	Show Video Record Control
+1507	qgc_json_zh_CN.ts	Show recording control in the UI.
+1508	qgc_json_zh_CN.ts	Video Recording Format
+1509	qgc_json_zh_CN.ts	Video recording file format.
+1510	qgc_json_zh_CN.ts	mkv,mov,mp4
+1511	qgc_json_zh_CN.ts	Maximum amount of disk space used by video recording.
+1512	qgc_json_zh_CN.ts	Enable/Disable Limits on Storage Usage
+1513	qgc_json_zh_CN.ts	When enabled, old video files will be auto-deleted when the total size of QGC-recorded video exceeds the maximum video storage usage.
+1514	qgc_json_zh_CN.ts	RTSP Video Timeout
+1515	qgc_json_zh_CN.ts	How long to wait before assuming RTSP link is gone.
+1516	qgc_json_zh_CN.ts	Video Stream Enabled
+1517	qgc_json_zh_CN.ts	Start/Stop Video Stream.
+1518	qgc_json_zh_CN.ts	Video Stream Disnabled When Armed
+1519	qgc_json_zh_CN.ts	Disable Video Stream when disarmed.
+1520	qgc_json_zh_CN.ts	Tweaks video for lower latency
+1521	qgc_json_zh_CN.ts	If this option is enabled, the rtpjitterbuffer is removed and the video sink is set to assynchronous mode, reducing the latency by about 200 ms.
+1522	qgc_json_zh_CN.ts	Force specific category of video decode
+1523	qgc_json_zh_CN.ts	Force the change of prioritization between video decode methods, allowing the user to force some video hardware decode plugins if necessary.
+1524	qgc_json_zh_CN.ts	Default,Force software decoder,Force NVIDIA decoder,Force VA-API decoder,Force DirectX3D 11 decoder,Force VideoToolbox decoder,Force Intel decoder,Force Vulkan decoder
+1525	qgc_json_zh_CN.ts	Operator ID. Maximum 20 characters.
+1526	qgc_json_zh_CN.ts	Operator ID is valid
+1527	qgc_json_zh_CN.ts	Operator ID has been checked using checksum.
+1528	qgc_json_zh_CN.ts	Operator ID type
+1529	qgc_json_zh_CN.ts	CAA
+1530	qgc_json_zh_CN.ts	Send Operator ID
+1531	qgc_json_zh_CN.ts	When enabled, sends operator ID message
+1532	qgc_json_zh_CN.ts	Flight Purpose
+1533	qgc_json_zh_CN.ts	Optional plain text for operator to specify operations data (Free Text). Maximum 23 characters.
+1534	qgc_json_zh_CN.ts	Emergency Text
+1535	qgc_json_zh_CN.ts	Optional plain text for operator to specify operations data (Emergency Text). Maximum 23 characters.
+1536	qgc_json_zh_CN.ts	Optional plain text for operator to specify operations data (Extended Text). Maximum 23 characters.
+1537	qgc_json_zh_CN.ts	Self ID type
+1538	qgc_json_zh_CN.ts	Flight Purpose,Emergency,Extended Status
+1539	qgc_json_zh_CN.ts	Send Self ID
+1540	qgc_json_zh_CN.ts	When enabled, sends self ID message
+1541	qgc_json_zh_CN.ts	Basic ID Type
+1542	qgc_json_zh_CN.ts	None,SerialNumber (ANSI/CTA-2063),CAA,UTM (RFC4122),Specific
+1543	qgc_json_zh_CN.ts	UA type
+1544	qgc_json_zh_CN.ts	Undefined,Airplane/FixedWing,Helicopter/Multirrotor,Gyroplane,VTOL,Ornithopter,Glider,Kite,Free Ballon,Captive Ballon,Airship,Parachute,Rocket,Tethered powered aircraft,Ground Obstacle,Other
+1545	qgc_json_zh_CN.ts	Send Basic ID
+1546	qgc_json_zh_CN.ts	When enabled, sends basic ID message
+1547	qgc_json_zh_CN.ts	Region of operation
+1548	qgc_json_zh_CN.ts	The region of operation the mission will take place in
+1549	qgc_json_zh_CN.ts	FAA,EU
+1550	qgc_json_zh_CN.ts	Location Type
+1551	qgc_json_zh_CN.ts	Operator location Type
+1552	qgc_json_zh_CN.ts	Takeoff(Not Supported),Live GNNS, Fixed (not for FAA)
+1553	qgc_json_zh_CN.ts	Latitude Fixed
+1554	qgc_json_zh_CN.ts	Fixed latitude to send on SYSTEM message
+1555	qgc_json_zh_CN.ts	Longitude Fixed
+1556	qgc_json_zh_CN.ts	Fixed Longitude to send on SYSTEM message
+1557	qgc_json_zh_CN.ts	Altitude Fixed
+1558	qgc_json_zh_CN.ts	Fixed Altitude to send on SYSTEM message
+1559	qgc_json_zh_CN.ts	Classification Type
+1560	qgc_json_zh_CN.ts	Classification Type of UAS
+1561	qgc_json_zh_CN.ts	Undeclared,EU
+1562	qgc_json_zh_CN.ts	Category
+1563	qgc_json_zh_CN.ts	Category of the UAS in the EU region
+1564	qgc_json_zh_CN.ts	Undeclared,Open,Specific,Certified
+1565	qgc_json_zh_CN.ts	Class
+1566	qgc_json_zh_CN.ts	Class of the UAS in the EU region
+1567	qgc_json_zh_CN.ts	Undeclared,Class 0,Class 1,Class 2,Class 3,Class 4,Class 5,Class 6
+1568	qgc_json_zh_CN.ts	Connect to ADSB SBS server
+1569	qgc_json_zh_CN.ts	Connect to ADSB SBS-1 server using specified address/port
+1570	qgc_json_zh_CN.ts	Host address
+1571	qgc_json_zh_CN.ts	Server port
+1572	qgc_json_zh_CN.ts	Enable on Screen Camera Control
+1573	qgc_json_zh_CN.ts	Type of on-screen control
+1574	qgc_json_zh_CN.ts	Click to point, click and drag
+1575	qgc_json_zh_CN.ts	Vertical camera field of view
+1576	qgc_json_zh_CN.ts	Horizontal camera field of view
+1577	qgc_json_zh_CN.ts	Maximum gimbal speed on click and drag (deg/sec)
+1578	qgc_json_zh_CN.ts	Show gimbal Azimuth indicator over vehicle icon in map
+1579	qgc_json_zh_CN.ts	Show Azimuth instead of local yaw on top toolbar gimbal indicator
+1580	qgc_json_zh_CN.ts	Show Azimuth Acquire/release buttons in the gimbal buttons panel
+1581	qgc_json_zh_CN.ts	Rate used for joystick button control (deg/sec)
+1582	qgc_json_zh_CN.ts	When a joystick button is set to gimbal left/right/up/down, it will send this rate when pressed, and it will stop moving when button is released
+1583	qgc_json_zh_CN.ts	Display the presets tab at start
+1584	qgc_json_zh_CN.ts	Show/Hide the mission item status display
+1585	qgc_json_zh_CN.ts	Allow missions to not require a takeoff item
+1586	qgc_json_zh_CN.ts	Allow configuring multiple landing sequences if the firmware supports it. The first one will be used for the mission, but in the event of an RTL, the one that is closest will be used instead.
+1587	qgc_json_zh_CN.ts	Show gimbal yaw visual only when set explicitly for the waypoint
+1588	qgc_json_zh_CN.ts	Forward
+1589	qgc_json_zh_CN.ts	Forward/Right
+1590	qgc_json_zh_CN.ts	Right
+1591	qgc_json_zh_CN.ts	Rear/Right
+1592	qgc_json_zh_CN.ts	Rear
+1593	qgc_json_zh_CN.ts	Rear/Left
+1594	qgc_json_zh_CN.ts	Left
+1595	qgc_json_zh_CN.ts	Forward/Left
+1596	qgc_json_zh_CN.ts	Up
+1597	qgc_json_zh_CN.ts	Down
+1598	qgc_json_zh_CN.ts	Minimum distance sensor can detect
+1599	qgc_json_zh_CN.ts	Maximum distance sensor can detect
+1600	qgc_json_zh_CN.ts	Roll Setpoint
+1601	qgc_json_zh_CN.ts	Pitch Setpoint
+1602	qgc_json_zh_CN.ts	Yaw Setpoint
+1603	qgc_json_zh_CN.ts	Roll Rate Setpoint
+1604	qgc_json_zh_CN.ts	Pitch Rate Setpoint
+1605	qgc_json_zh_CN.ts	Yaw Rate Setpoint
+1606	qgc_json_zh_CN.ts	Battery Id
+1607	qgc_json_zh_CN.ts	Battery Function
+1608	qgc_json_zh_CN.ts	n/a,All Flight Systems,Propulsion,Avionics,Payload
+1609	qgc_json_zh_CN.ts	n/a,LIPO,LIFE,LION,NIMH
+1610	qgc_json_zh_CN.ts	Percent
+1611	qgc_json_zh_CN.ts	Consumed
+1612	qgc_json_zh_CN.ts	Current
+1613	qgc_json_zh_CN.ts	Watts
+1614	qgc_json_zh_CN.ts	Time Remaining
+1615	qgc_json_zh_CN.ts	n/a,Ok,Low,Critical,Emergency,Failed,Unhealthy,Charging
+1616	qgc_json_zh_CN.ts	Generator Speed
+1617	qgc_json_zh_CN.ts	Battery Current
+1618	qgc_json_zh_CN.ts	Load Current
+1619	qgc_json_zh_CN.ts	Power Generated
+1620	qgc_json_zh_CN.ts	Bus Voltage
+1621	qgc_json_zh_CN.ts	Rectifier Temperature
+1622	qgc_json_zh_CN.ts	Battery Current Setpoint
+1623	qgc_json_zh_CN.ts	Generator Temperature
+1624	qgc_json_zh_CN.ts	runtime
+1625	qgc_json_zh_CN.ts	Time until Maintenance
+1626	qgc_json_zh_CN.ts	Longitude
+1627	qgc_json_zh_CN.ts	MGRS Position
+1628	qgc_json_zh_CN.ts	None,None,2D Lock,3D Lock,3D DGPS Lock,3D RTK GPS Lock (float),3D RTK GPS Lock (fixed),Static (fixed)
+1629	qgc_json_zh_CN.ts	Vibe xAxis
+1630	qgc_json_zh_CN.ts	Vibe yAxis
+1631	qgc_json_zh_CN.ts	Vibe zAxis
+1632	qgc_json_zh_CN.ts	Clip Count (1)
+1633	qgc_json_zh_CN.ts	Clip Count (2)
+1634	qgc_json_zh_CN.ts	Wind Direction
+1635	qgc_json_zh_CN.ts	Wind Spd
+1636	qgc_json_zh_CN.ts	Wind Spd (vert)
+1637	qgc_json_zh_CN.ts	Index Of The First ESC In This Message
+1638	qgc_json_zh_CN.ts	Rotation Per Minute
+1639	qgc_json_zh_CN.ts	Blocks Pending
+1640	qgc_json_zh_CN.ts	Blocks Loaded
+1641	qgc_json_zh_CN.ts	Health
+1642	qgc_json_zh_CN.ts	Ecu Index
+1643	qgc_json_zh_CN.ts	Rpm
+1644	qgc_json_zh_CN.ts	Fuel Consumed
+1645	qgc_json_zh_CN.ts	Fuel Flow
+1646	qgc_json_zh_CN.ts	Engine Load
+1647	qgc_json_zh_CN.ts	Throttle Position
+1648	qgc_json_zh_CN.ts	Spark dwell time
+1649	qgc_json_zh_CN.ts	BarometricPressure
+1650	qgc_json_zh_CN.ts	Intake mainfold pressure
+1651	qgc_json_zh_CN.ts	Intake mainfold temperature
+1652	qgc_json_zh_CN.ts	Cylinder head temperature
+1653	qgc_json_zh_CN.ts	Ignition Timing
+1654	qgc_json_zh_CN.ts	Injection Time
+1655	qgc_json_zh_CN.ts	Exhaust gas Temperature
+1656	qgc_json_zh_CN.ts	Throttle Out
+1657	qgc_json_zh_CN.ts	Pt Compensation
+1658	qgc_json_zh_CN.ts	Temperature (1)
+1659	qgc_json_zh_CN.ts	Temperature (2)
+1660	qgc_json_zh_CN.ts	Camera Tilt
+1661	qgc_json_zh_CN.ts	Tether Turns
+1662	qgc_json_zh_CN.ts	Lights 1 level
+1663	qgc_json_zh_CN.ts	Lights 2 level
+1664	qgc_json_zh_CN.ts	Pilot Gain
+1665	qgc_json_zh_CN.ts	Input Hold
+1666	qgc_json_zh_CN.ts	Disabled,Enabled
+1667	qgc_json_zh_CN.ts	RFTarget
+1668	qgc_json_zh_CN.ts	Roll/Pitch Toggle
+1669	qgc_json_zh_CN.ts	Disabled,Enabled,Unavailable
+1670	qgc_json_zh_CN.ts	Heading
+1671	qgc_json_zh_CN.ts	Roll Rate
+1672	qgc_json_zh_CN.ts	Pitch Rate
+1673	qgc_json_zh_CN.ts	Yaw Rate
+1674	qgc_json_zh_CN.ts	Ground Speed
+1675	qgc_json_zh_CN.ts	Air Speed
+1676	qgc_json_zh_CN.ts	Climb Rate
+1677	qgc_json_zh_CN.ts	Alt (Rel)
+1678	qgc_json_zh_CN.ts	Alt (AMSL)
+1679	qgc_json_zh_CN.ts	Alt (Above Terrain)
+1680	qgc_json_zh_CN.ts	Flight Distance
+1681	qgc_json_zh_CN.ts	Distance to Home
+1682	qgc_json_zh_CN.ts	Time to Home
+1683	qgc_json_zh_CN.ts	Heading to Home
+1684	qgc_json_zh_CN.ts	Distance to GCS
+1685	qgc_json_zh_CN.ts	Mission Item Index
+1686	qgc_json_zh_CN.ts	Next WP Heading
+1687	qgc_json_zh_CN.ts	Next WP distance
+1688	qgc_json_zh_CN.ts	Flight Time
+1689	qgc_json_zh_CN.ts	Hobbs Meter
+1690	qgc_json_zh_CN.ts	Throttle %
+1691	qgc_json_zh_CN.ts	Imu temperature
+1692	qgc_json_zh_CN.ts	UTC Time
+1693	qgc_json_zh_CN.ts	X
+1694	qgc_json_zh_CN.ts	Y
+1695	qgc_json_zh_CN.ts	Z
+1696	qgc_json_zh_CN.ts	VX
+1697	qgc_json_zh_CN.ts	Vy
+1698	qgc_json_zh_CN.ts	Vz
+1699	qgc_json_zh_CN.ts	Humidity %
+1700	qgc_json_zh_CN.ts	ID
+1701	qgc_json_zh_CN.ts	RPM 1
+1702	qgc_json_zh_CN.ts	RPM 2
+1703	qgc_json_zh_CN.ts	RPM 3
+1704	qgc_json_zh_CN.ts	RPM 4
+1705	qgc_json_zh_CN.ts	Good Attitude Esimate
+1706	qgc_json_zh_CN.ts	Good Horiz Vel Estimate
+1707	qgc_json_zh_CN.ts	Good Vert Vel Estimate
+1708	qgc_json_zh_CN.ts	Good Horiz Pos Rel Estimate
+1709	qgc_json_zh_CN.ts	Good Horiz Pos Abs Estimate
+1710	qgc_json_zh_CN.ts	Good Vert Pos Abs Estimate
+1711	qgc_json_zh_CN.ts	Good Vert Pos AGL Estimate
+1712	qgc_json_zh_CN.ts	Good Const Pos Mode Estimate
+1713	qgc_json_zh_CN.ts	Good Pred Horiz Pos Rel Estimate
+1714	qgc_json_zh_CN.ts	Good Pred Horiz Pos Abs Estimate
+1715	qgc_json_zh_CN.ts	Gps Glitch
+1716	qgc_json_zh_CN.ts	Accel Error
+1717	qgc_json_zh_CN.ts	Vel Ratio
+1718	qgc_json_zh_CN.ts	Horiz Pos Ratio
+1719	qgc_json_zh_CN.ts	Vert Pos Ratio
+1720	qgc_json_zh_CN.ts	Mag Ratio
+1721	qgc_json_zh_CN.ts	HAGL Ratio
+1722	qgc_json_zh_CN.ts	TAS Ratio
+1723	qgc_json_zh_CN.ts	Horiz Pos Accuracy
+1724	qgc_json_zh_CN.ts	Vert Pos Accuracy
+1725	qgc_json_zh_CN.ts	Current Survey-In Accuracy
+1726	qgc_json_zh_CN.ts	Current Survey-In Latitude
+1727	qgc_json_zh_CN.ts	Current Survey-In Longitude
+1728	qgc_json_zh_CN.ts	Current Survey-In Altitude
+1729	qgc_json_zh_CN.ts	Current Survey-In Duration
+1730	qgc_json_zh_CN.ts	Survey-In Valid
+1731	qgc_json_zh_CN.ts	Survey-In Active
+1732	qgc_json_zh_CN.ts	Number of Satellites
+1733	qgc_json_zh_CN.ts	Scale the RC range
+1734	qgc_json_zh_CN.ts	Parameter value when RC output is 0
+1735	qgc_json_zh_CN.ts	Minimum parameter value
+1736	qgc_json_zh_CN.ts	Maximum parameter value
+1737	qgc_json_zh_CN.ts	Latitude of item position
+1738	qgc_json_zh_CN.ts	Longitude of item position
+1739	qgc_json_zh_CN.ts	Easting of item position
+1740	qgc_json_zh_CN.ts	Northing of item position
+1741	qgc_json_zh_CN.ts	UTM zone
+1742	qgc_json_zh_CN.ts	Hemisphere for position
+1743	qgc_json_zh_CN.ts	North,South
+1744	qgc_json_zh_CN.ts	Radius for geofence circle.
+1745	qgc_json_zh_CN.ts	Angle from ground station to vehicle
+1746	qgc_json_zh_CN.ts	Horizontal distance from ground station to vehicle
+1747	qgc_json_zh_CN.ts	Vertical distance from Launch (home) position to vehicle
+1748	qgc_json_zh_CN.ts	Amount of additional distance to add outside the survey area for vehicle turn around.
+1749	qgc_json_zh_CN.ts	Camera continues taking images in turn arounds.
+1750	qgc_json_zh_CN.ts	Stop and Hover at each image point before taking image
+1751	qgc_json_zh_CN.ts	Refly the pattern at a 90 degree angle
+1752	qgc_json_zh_CN.ts	Additional waypoints within the transect will be added if the terrain altitude difference grows larger than this tolerance.
+1753	qgc_json_zh_CN.ts	The maximum climb rate from one waypoint to another when adjusting for terrain. Set to 0 for no max.
+1754	qgc_json_zh_CN.ts	The maximum descent rate from one waypoint to another when adjusting for terrain. Set to 0 for no max.
+1755	qgc_json_zh_CN.ts	Distance between landing and approach points.
+1756	qgc_json_zh_CN.ts	Heading from approach to land point.
+1757	qgc_json_zh_CN.ts	Altitude to begin landing approach from.
+1758	qgc_json_zh_CN.ts	Loiter radius.
+1759	qgc_json_zh_CN.ts	Loiter clockwise around the final approach point.
+1760	qgc_json_zh_CN.ts	Altitude for landing point on ground.
+1761	qgc_json_zh_CN.ts	Use a loiter to altitude item for final appoach. Otherwise use a regular waypoint.
+1762	qgc_json_zh_CN.ts	Stop taking photos
+1763	qgc_json_zh_CN.ts	Stop taking video
+1764	qgc_json_zh_CN.ts	Altitude for the bottom layer of the structure scan.
+1765	qgc_json_zh_CN.ts	Corridor width. Specify 0 width for a single pass scan.
+1766	qgc_json_zh_CN.ts	Distance between each triggering of the camera. 0 specifies not camera trigger.
+1767	qgc_json_zh_CN.ts	Amount of spacing in between parallel grid lines.
+1768	qgc_json_zh_CN.ts	Amount of additional distance to add outside the survey area for vehicle turnaround.
+1769	qgc_json_zh_CN.ts	Gimbal pitch rotation.
+1770	qgc_json_zh_CN.ts	Vehicle will fly to/from the structure at this altitude.
+1771	qgc_json_zh_CN.ts	Altitude for the bottomost covered area of the scan. You can adjust this value such that the Bottom Layer Alt will fly above obstacles on the ground.
+1772	qgc_json_zh_CN.ts	Number of scan layers.
+1773	qgc_json_zh_CN.ts	Height of structure being scanned.
+1774	qgc_json_zh_CN.ts	Start scanning from top of structure.
+1775	qgc_json_zh_CN.ts	Camera name.
+1776	qgc_json_zh_CN.ts	Width of camera image sensor.
+1777	qgc_json_zh_CN.ts	Height of camera image sensor.
+1778	qgc_json_zh_CN.ts	Camera image resolution width.
+1779	qgc_json_zh_CN.ts	Camera image resolution height.
+1780	qgc_json_zh_CN.ts	Focal length of camera lens.
+1781	qgc_json_zh_CN.ts	Camera on vehicle is in landscape orientation.
+1782	qgc_json_zh_CN.ts	Camera orientation ix fixed and cannot be changed.
+1783	qgc_json_zh_CN.ts	Minimum amount of time between each camera trigger.
+1784	qgc_json_zh_CN.ts	Value specified is distance to surface.
+1785	qgc_json_zh_CN.ts	Distance vehicle is away from surface.
+1786	qgc_json_zh_CN.ts	Image desity at surface.
+1787	qgc_json_zh_CN.ts	Amount of overlap between images in the forward facing direction.
+1788	qgc_json_zh_CN.ts	Amount of overlap between images in the side facing direction.
+1789	qgc_json_zh_CN.ts	Set the current flight speed
+1790	qgc_json_zh_CN.ts	Distance between approach and land points.
+1791	qgc_json_zh_CN.ts	Command a specific speed for the approach, useful for reducing energy before the glide slope.
+1792	qgc_json_zh_CN.ts	Speed to perform the approach at.
+1793	qgc_json_zh_CN.ts	Altitude for landing point.
+1794	qgc_json_zh_CN.ts	The glide slope between the loiter and landing point.
+1795	qgc_json_zh_CN.ts	Value controller approach point is distance
+1796	qgc_json_zh_CN.ts	Latitude of rally point position
+1797	qgc_json_zh_CN.ts	Longitude of rally point position
+1798	qgc_json_zh_CN.ts	Altitude of rally point position (home relative)
+1799	qgc_json_zh_CN.ts	Latitude of breach return point position
+1800	qgc_json_zh_CN.ts	Longitude of breach return point position
+1801	qgc_json_zh_CN.ts	Altitude of breach return point position (Rel)
+1802	qgc_json_zh_CN.ts	Home Position
+1803	qgc_json_zh_CN.ts	Hour (utc)
+1804	qgc_json_zh_CN.ts	Offset
+1805	qgc_json_zh_CN.ts	Set actuator to specified output value (range [-1, 1]).
+1806	qgc_json_zh_CN.ts	Actuator 1
+1807	qgc_json_zh_CN.ts	Actuator 2
+1808	qgc_json_zh_CN.ts	Actuator 3
+1809	qgc_json_zh_CN.ts	Actuator 4
+1810	qgc_json_zh_CN.ts	Flight termination
+1811	qgc_json_zh_CN.ts	Control the gimbal during the mission
+1812	qgc_json_zh_CN.ts	Pitch rate
+1813	qgc_json_zh_CN.ts	Yaw rate
+1814	qgc_json_zh_CN.ts	Follow yaw
+1815	qgc_json_zh_CN.ts	Follow yaw, Lock yaw
+1816	qgc_json_zh_CN.ts	Primary,first gimbal,second gimbal
+1817	qgc_json_zh_CN.ts	Camera trigger distance
+1818	qgc_json_zh_CN.ts	Disable,Enable,Release
+1819	qgc_json_zh_CN.ts	Control a gripper mechanism.
+1820	qgc_json_zh_CN.ts	Gripper id
+1821	qgc_json_zh_CN.ts	No change,Take photo,Take photos (time),Take photos (distance),Stop taking photos,Start recording video,Stop recording video
+1822	qgc_json_zh_CN.ts	Specify the time between each photo
+1823	qgc_json_zh_CN.ts	Gimbal yaw rotation.
+1824	qgc_json_zh_CN.ts	Specify whether the camera should switch to Photo, Video or Survey mode
+1825	qgc_json_zh_CN.ts	Photo,Video,Survey
+1826	qgc_json_zh_CN.ts	Fly every other transect in each pass.
+1827	qgc_json_zh_CN.ts	Split mission concave polygons into separate regular, convex polygons.
